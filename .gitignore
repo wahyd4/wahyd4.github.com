@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+package-lock.json
+
+# hexo generated output
+public/
+.deploy_git/
+db.json
+
+# logs
+*.log
+
+# os
+.DS_Store
+Thumbs.db
+
+# python
+__pycache__/
+*.pyc
+.venv/
