@@ -1,9 +1,9 @@
 # dependencies
 node_modules/
-package-lock.json
 
 # hexo generated output
 public/
+public-preview/
 .deploy_git/
 db.json
 
