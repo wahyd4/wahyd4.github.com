@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
@@ -15,22 +15,21 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"toozhao.com","root":"/","images":"/images","scheme":"Muse","darkmode":false,"version":"8.25.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"}}</script><script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/config.min.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"toozhao.com","root":"/","images":"/images","scheme":"Muse","darkmode":false,"version":"8.28.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"b2t":true,"scrollpercent":true},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":5,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="更新：我已经把源码共享出来了，大家可以随便下载！ 最近帮老师做一个拍照上传的小android 应用。以前虽然看过这方面的东西，但是没有真正做过东西出来，这次老师要求在一个星期左右做出来，其实还是给了我不少压力，于是自己一边学习，一边写代码，同时在望山找了大量的东西，最初都没有解决这个问题。后面才慢慢解决这些问题。  下面是我写的源码给大家分享一下，说明一下，这些代码是调试完成可以运行的，当然这里">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Android 拍照并上传图片到服务器源码">
-<meta property="og:url" content="https://toozhao.com/2011/06/16/android-take-photo-and-upload/index.html">
+<meta property="og:url" content="https://toozhao.com/2011/06/16/android-take-photo-and-upload/">
 <meta property="og:site_name" content="大染志">
 <meta property="og:description" content="更新：我已经把源码共享出来了，大家可以随便下载！ 最近帮老师做一个拍照上传的小android 应用。以前虽然看过这方面的东西，但是没有真正做过东西出来，这次老师要求在一个星期左右做出来，其实还是给了我不少压力，于是自己一边学习，一边写代码，同时在望山找了大量的东西，最初都没有解决这个问题。后面才慢慢解决这些问题。  下面是我写的源码给大家分享一下，说明一下，这些代码是调试完成可以运行的，当然这里">
-<meta property="og:locale">
+<meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2011-06-15T14:00:00.000Z">
-<meta property="article:modified_time" content="2025-10-27T10:42:00.887Z">
+<meta property="article:modified_time" content="2026-08-03T23:42:08.691Z">
 <meta property="article:author" content="Junv">
-<meta property="article:tag" content="java">
 <meta property="article:tag" content="android">
+<meta property="article:tag" content="java">
 <meta property="article:tag" content="web">
 <meta name="twitter:card" content="summary">
 
@@ -38,14 +37,11 @@
 <link rel="canonical" href="https://toozhao.com/2011/06/16/android-take-photo-and-upload/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-Hans","comments":true,"permalink":"https://toozhao.com/2011/06/16/android-take-photo-and-upload/","path":"2011/06/16/android-take-photo-and-upload/","title":"Android 拍照并上传图片到服务器源码"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://toozhao.com/2011/06/16/android-take-photo-and-upload/","path":"2011/06/16/android-take-photo-and-upload/","title":"Android 拍照并上传图片到服务器源码"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>Android 拍照并上传图片到服务器源码 | 大染志</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7N71TMKK99"></script>
-  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-7N71TMKK99","only_pageview":false,"measure_protocol_api_secret":null}</script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/third-party/analytics/google-analytics.min.js" defer></script>
 
 
 
@@ -56,34 +52,175 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/utils.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/motion.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/sidebar.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/next-boot.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script><script src="/js/bookmark.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
 
   
 
 
 
 
+<style>
+/* =========================================================
+   Toozhao blog custom styles (injected via head.njk)
+   阅读体验优化 — 微信读书风格
+   ========================================================= */
+html { scroll-behavior: smooth; }
 
+/* 主内容阅读宽度 */
+.post-block, .posts-expand .post-block {
+  max-width: 760px;
+}
 
-  
+.post-title {
+  font-size: 1.7em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
 
+.post-meta { color: #999; font-size: 0.9em; }
 
+.post-body {
+  font-size: 1.05em;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+  color: #333;
+}
+.post-body p {
+  margin: 1.1em 0;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+.post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 {
+  line-height: 1.4;
+  margin-top: 1.6em;
+  margin-bottom: 0.8em;
+  font-weight: 600;
+  color: #222;
+}
+.post-body h2::before, .post-body h3::before, .post-body h4::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 0.9em;
+  background: #4a90d9;
+  border-radius: 2px;
+  margin-right: 10px;
+  vertical-align: -0.08em;
+}
+.post-body img {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  margin: 0.6em auto;
+  display: block;
+  max-width: 100%;
+}
+.post-body blockquote {
+  border-left: 4px solid #4a90d9;
+  background: rgba(74, 144, 217, 0.06);
+  margin: 1.4em 0;
+  padding: 0.8em 1.2em;
+  border-radius: 0 8px 8px 0;
+  color: #555;
+}
+.post-body blockquote p { margin: 0.4em 0; }
+.post-body a {
+  color: #2d6cdf;
+  border-bottom: 1px solid rgba(45, 108, 223, 0.3);
+  transition: color 0.2s, border-color 0.2s;
+}
+.post-body a:hover { color: #1a4fae; border-bottom-color: #1a4fae; }
+.post-body code {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.9em;
+  color: #c7254e;
+}
+.post-body table {
+  border-collapse: collapse;
+  margin: 1.2em auto;
+  font-size: 0.95em;
+}
+.post-body table th, .post-body table td {
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+}
+.post-body table th { background: #f5f7fa; font-weight: 600; }
+.post-body table tr:nth-child(even) { background: #fafbfc; }
+.post-body ul, .post-body ol { padding-left: 1.6em; margin: 0.8em 0; }
+.post-body ul li, .post-body ol li { margin: 0.35em 0; }
+.post-body hr {
+  border: none;
+  border-top: 1px dashed #ccc;
+  margin: 2em auto;
+  width: 60%;
+}
 
+/* 暗色模式（跟随系统，不依赖 NexT darkmode class） */
+@media (prefers-color-scheme: dark) {
+  body { background: #1b1f24; color: #c8cdd3; }
+  .post-body { color: #c8cdd3; }
+  .post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 { color: #e8eaed; }
+  .post-body blockquote { background: rgba(74, 144, 217, 0.1); color: #9aa5b1; }
+  .post-body code { background: rgba(255, 255, 255, 0.1); color: #e88388; }
+  .post-body table th, .post-body table td { border-color: #3a3f45; }
+  .post-body table th { background: #2d3238; }
+  .post-body table tr:nth-child(even) { background: #262a2f; }
+  .post-meta { color: #777; }
+}
 
+::selection { background: rgba(74, 144, 217, 0.25); }
+
+/* 字体调节按钮 */
+.font-size-control {
+  position: fixed;
+  right: 18px;
+  bottom: 90px;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  user-select: none;
+}
+.font-size-control button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 3px 8px;
+  opacity: 0.85;
+}
+.font-size-control button:hover { opacity: 1; }
+</style>
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
     <div class="column">
       <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
   <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar" role="button">
+    <div class="toggle" aria-label="切换导航栏" role="button">
         <span class="toggle-line"></span>
         <span class="toggle-line"></span>
         <span class="toggle-line"></span>
@@ -97,11 +234,12 @@
       <p class="site-title">大染志</p>
       <i class="logo-line"></i>
     </a>
-      <p class="site-subtitle" itemprop="description">想要玩得很 High 的程序员</p>
+      <p class="site-subtitle" itemprop="description">Junv's blog</p>
   </div>
 
   <div class="site-nav-right">
-    <div class="toggle popup-trigger" aria-label="Search" role="button">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
     </div>
   </div>
 </div>
@@ -109,12 +247,38 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">308</span></a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags<span class="badge">249</span></a></li><li class="menu-item menu-item-知识图谱"><a href="https://wiki.toozhao.com/" rel="section" target="_blank"><i class="fa fa-sitemap fa-fw"></i>知识图谱</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
   </ul>
 </nav>
 
 
 
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
 
 </header>
         
@@ -124,10 +288,10 @@
     <div class="sidebar-inner sidebar-overview-active">
       <ul class="sidebar-nav">
         <li class="sidebar-nav-toc">
-          Table of Contents
+          文章目录
         </li>
         <li class="sidebar-nav-overview">
-          Overview
+          站点概览
         </li>
       </ul>
 
@@ -139,29 +303,34 @@
 
         <div class="site-overview-wrap sidebar-panel">
           <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Junv"
+      src="/images/avatar.gif">
   <p class="site-author-name" itemprop="name">Junv</p>
-  <div class="site-description" itemprop="description">Go, JavaScript, Ruby on Rails, Java,Docker, CI, CD, Photography</div>
+  <div class="site-description" itemprop="description">分享编程、运维、生活与思考</div>
 </div>
 <div class="site-state-wrap animated">
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">308</span>
-          <span class="site-state-item-name">posts</span>
+          <span class="site-state-item-count">310</span>
+          <span class="site-state-item-name">日志</span>
         </a>
-      </div>
-      <div class="site-state-item site-state-categories">
-          <a href="/categories/">
-        <span class="site-state-item-count">69</span>
-        <span class="site-state-item-name">categories</span></a>
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
         <span class="site-state-item-count">249</span>
-        <span class="site-state-item-name">tags</span></a>
+        <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
 </div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/wahyd4" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wahyd4" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
+  </div>
 
         </div>
       </div>
@@ -183,7 +352,7 @@
   
   
 
-  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-Hans">
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
     <link itemprop="mainEntityOfPage" href="https://toozhao.com/2011/06/16/android-take-photo-and-upload/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -193,7 +362,7 @@
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
       <meta itemprop="name" content="大染志">
-      <meta itemprop="description" content="Go, JavaScript, Ruby on Rails, Java,Docker, CI, CD, Photography">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
@@ -211,25 +380,16 @@
       <span class="post-meta-item-icon">
         <i class="far fa-calendar"></i>
       </span>
-      <span class="post-meta-item-text">Posted on</span>
+      <span class="post-meta-item-text">发表于</span>
 
-      <time title="Created: 2011-06-16 00:00:00" itemprop="dateCreated datePublished" datetime="2011-06-16T00:00:00+10:00">2011-06-16</time>
+      <time title="创建时间：2011-06-16 00:00:00" itemprop="dateCreated datePublished" datetime="2011-06-16T00:00:00+10:00">2011-06-16</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
         <i class="far fa-calendar-check"></i>
       </span>
-      <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2025-10-27 21:42:00" itemprop="dateModified" datetime="2025-10-27T21:42:00+11:00">2025-10-27</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-folder"></i>
-      </span>
-      <span class="post-meta-item-text">In</span>
-        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/%E7%BC%96%E7%A8%8B%E4%B9%8B%E7%BE%8E/" itemprop="url" rel="index"><span itemprop="name">编程之美</span></a>
-        </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
     </span>
 
   
@@ -242,114 +402,17 @@
     
     
     <div class="post-body" itemprop="articleBody"><blockquote>
-<p><span style="color: #ff0000;"><strong>更新：我已经把源码共享出来了，大家可以随便下载！</strong></span></p>
+<p><strong>更新：我已经把源码共享出来了，大家可以随便下载！</strong></p>
 <p>最近帮老师做一个拍照上传的小android 应用。以前虽然看过这方面的东西，但是没有真正做过东西出来，这次老师要求在一个星期左右做出来，其实还是给了我不少压力，于是自己一边学习，一边写代码，同时在望山找了大量的东西，最初都没有解决这个问题。后面才慢慢解决这些问题。</p>
 </blockquote>
-<p>下面是我写的源码给大家分享一下，说明一下，这些代码是调试完成可以运行的，当然这里没有提出全部的完整代码。如果各位需要的话，给我留言吧，我会通过邮箱发给大家的。 补充servlet端源代码：<a title="android上传图片到服务器server端servlet源码" href="http://toozhao.com/2011/06/android%E4%B8%8A%E4%BC%A0%E5%9B%BE%E7%89%87%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8server%E7%AB%AFservlet%E6%BA%90%E7%A0%81/" target="_blank">Android上传图片到服务器Server端servlet源码</a>。这里的程序没有涉及服务器端使用的Servlet代码。稍后在贴出来给大家把。</p>
-<pre class="brush: java; title: ; notranslate" title="">// 选择拍照上传，获取bitmap 对象，并保存到sdcard中。
-(takePhoto = (Button) findViewById(R.id.take_photo)) .setOnClickListener(new OnClickListener() {
-@Override public void onClick(View v) {
-//启动相机
-Intent myIntent = new Intent( android.provider.MediaStore.ACTION_IMAGE_CAPTURE);
-startActivityForResult(myIntent, ACTIVITY_IMAGE_CAPTURE);
-} });
-// 因为调用了startActivityForResult，调用相机后回执行这个方法
-@Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-if (resultCode == RESULT_OK) {
-//获取bitmap对象
-Bundle dataBundle = data.getExtras();
-Bitmap btp = (Bitmap) dataBundle.get("data");
-data.putExtra(MediaStore.EXTRA_OUTPUT, btp);
-/ 如果Junv文件夹不存在则创建文件夹，并将bitmap图像文件保存
-dir = new File(ptoDir);
-if (!dir.exists()) { dir.mkdirs(); Log.d("创建文件夹", "。。。。。。。。。。。成功"); }
- // 为文件随机产生文件名 
-File tmpFile = new File(ptoDir, picName = System.currentTimeMillis() + ".jpg");
-uploadFile = ptoDir + picName;
-try {
-// 将bitmap转为jpg文件保存
-FileOutputStream fileOut = new FileOutputStream(tmpFile);
-btp.compress(CompressFormat.JPEG, 100, fileOut);
-} catch (FileNotFoundException e) {
-//捕获异常
-Log.d("File Saving", "fail.....");
-}
-// 将照片显示到程序中
-ImageView myImage = (ImageView) findViewById(R.id.show_img);
-//设置图片大小
-btp = Bitmap.createScaledBitmap(btp, myImage.getWidth() - 10, myImage.getHeight() - 10, true);
-//将图片加载到imageView中
-myImage.setImageBitmap(btp);
-myImage.setPadding(2, 2, 2, 2); } else { return; }
-}
-</pre>
+<p>下面是我写的源码给大家分享一下，说明一下，这些代码是调试完成可以运行的，当然这里没有提出全部的完整代码。如果各位需要的话，给我留言吧，我会通过邮箱发给大家的。 补充servlet端源代码：<a href="http://toozhao.com/2011/06/android%E4%B8%8A%E4%BC%A0%E5%9B%BE%E7%89%87%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8server%E7%AB%AFservlet%E6%BA%90%E7%A0%81/" title="android上传图片到服务器server端servlet源码">Android上传图片到服务器Server端servlet源码</a>。这里的程序没有涉及服务器端使用的Servlet代码。稍后在贴出来给大家把。</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 选择拍照上传，获取bitmap 对象，并保存到sdcard中。</span></span><br><span class="line">(takePhoto = (Button) findViewById(R.id.take_photo)) .setOnClickListener(<span class="keyword">new</span> <span class="title class_">OnClickListener</span>() &#123;</span><br><span class="line"><span class="meta">@Override</span> <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">onClick</span><span class="params">(View v)</span> &#123;</span><br><span class="line"><span class="comment">//启动相机</span></span><br><span class="line"><span class="type">Intent</span> <span class="variable">myIntent</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Intent</span>( android.provider.MediaStore.ACTION_IMAGE_CAPTURE);</span><br><span class="line">startActivityForResult(myIntent, ACTIVITY_IMAGE_CAPTURE);</span><br><span class="line">&#125; &#125;);</span><br><span class="line"><span class="comment">// 因为调用了startActivityForResult，调用相机后回执行这个方法</span></span><br><span class="line"><span class="meta">@Override</span> <span class="keyword">protected</span> <span class="keyword">void</span> <span class="title function_">onActivityResult</span><span class="params">(<span class="type">int</span> requestCode, <span class="type">int</span> resultCode, Intent data)</span> &#123;</span><br><span class="line"><span class="keyword">if</span> (resultCode == RESULT_OK) &#123;</span><br><span class="line"><span class="comment">//获取bitmap对象</span></span><br><span class="line"><span class="type">Bundle</span> <span class="variable">dataBundle</span> <span class="operator">=</span> data.getExtras();</span><br><span class="line"><span class="type">Bitmap</span> <span class="variable">btp</span> <span class="operator">=</span> (Bitmap) dataBundle.get(<span class="string">&quot;data&quot;</span>);</span><br><span class="line">data.putExtra(MediaStore.EXTRA_OUTPUT, btp);</span><br><span class="line">/ 如果Junv文件夹不存在则创建文件夹，并将bitmap图像文件保存</span><br><span class="line">dir = <span class="keyword">new</span> <span class="title class_">File</span>(ptoDir);</span><br><span class="line"><span class="keyword">if</span> (!dir.exists()) &#123; dir.mkdirs(); Log.d(<span class="string">&quot;创建文件夹&quot;</span>, <span class="string">&quot;。。。。。。。。。。。成功&quot;</span>); &#125;</span><br><span class="line"> <span class="comment">// 为文件随机产生文件名 </span></span><br><span class="line"><span class="type">File</span> <span class="variable">tmpFile</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">File</span>(ptoDir, picName = System.currentTimeMillis() + <span class="string">&quot;.jpg&quot;</span>);</span><br><span class="line">uploadFile = ptoDir + picName;</span><br><span class="line"><span class="keyword">try</span> &#123;</span><br><span class="line"><span class="comment">// 将bitmap转为jpg文件保存</span></span><br><span class="line"><span class="type">FileOutputStream</span> <span class="variable">fileOut</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">FileOutputStream</span>(tmpFile);</span><br><span class="line">btp.compress(CompressFormat.JPEG, <span class="number">100</span>, fileOut);</span><br><span class="line">&#125; <span class="keyword">catch</span> (FileNotFoundException e) &#123;</span><br><span class="line"><span class="comment">//捕获异常</span></span><br><span class="line">Log.d(<span class="string">&quot;File Saving&quot;</span>, <span class="string">&quot;fail.....&quot;</span>);</span><br><span class="line">&#125;</span><br><span class="line"><span class="comment">// 将照片显示到程序中</span></span><br><span class="line"><span class="type">ImageView</span> <span class="variable">myImage</span> <span class="operator">=</span> (ImageView) findViewById(R.id.show_img);</span><br><span class="line"><span class="comment">//设置图片大小</span></span><br><span class="line">btp = Bitmap.createScaledBitmap(btp, myImage.getWidth() - <span class="number">10</span>, myImage.getHeight() - <span class="number">10</span>, <span class="literal">true</span>);</span><br><span class="line"><span class="comment">//将图片加载到imageView中</span></span><br><span class="line">myImage.setImageBitmap(btp);</span><br><span class="line">myImage.setPadding(<span class="number">2</span>, <span class="number">2</span>, <span class="number">2</span>, <span class="number">2</span>); &#125; <span class="keyword">else</span> &#123; <span class="keyword">return</span>; &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 <p>执行完这个方法，我们通过bitmap对象将拍照所得已经显示在程序里面了，然后之所以将其保存为文件，是为了上传的方便。</p>
 <p>然后下面是一个上传的图片的方法，大概就是将图片构建成流发送到是、服务器端，这个代码是使用的网上一个前辈的代码，这里不知道他的地址了，但是还是说明一下吧，并表示感谢。</p>
-<pre class="brush: java; title: ; notranslate" title="">//上传文件至Server的方法
-private void uploadFile(Bitmap btp) {
- String end = "rn";
- String twoHyphens = "--"; 
-String boundary = "*****";
-try {
-URL url = new URL(actionUrl); 
-HttpURLConnection con = (HttpURLConnection) 
-url.openConnection();
-//允许Input、Output，不使用Cache
-con.setDoInput(true);
-con.setDoOutput(true);
-con.setUseCaches(false);
-//设置传送的method=POST
-con.setRequestMethod("POST");
-//setRequestProperty
-con.setRequestProperty("Connection", "Keep-Alive");
-con.setRequestProperty("Charset", "UTF-8");
-con.setRequestProperty("Content-Type", "multipart/form-data;boundary=" + boundary);
-// 设置DataOutputStream
-DataOutputStream ds = new DataOutputStream(con.getOutputStream());
-ds.writeBytes(twoHyphens + boundary + end);
-ds.writeBytes("Content-Disposition: form-data; " + "name="file1";
-filename="" + picName + """ + end); 
-ds.writeBytes(end);
-//取得文件的FileInputStream
-FileInputStream fStream = new FileInputStream(uploadFile);
-// 设置每次写入1024bytes
-int bufferSize = 1024;
- byte[] buffer = new byte[bufferSize];
-int length = -1;
-// 从文件读取数据至缓冲区
-while ((length = fStream.read(buffer)) != -1)
-{
- // 将资料写入DataOutputStream中  
-ds.write(buffer, 0, length);
- }
-ds.writeBytes(end);
-ds.writeBytes(twoHyphens + boundary + twoHyphens + end);
-//close streams
-fStream.close();
-ds.flush();
-// 取得Response内容
-InputStream is = con.getInputStream();
-int ch;
-StringBuffer b = new StringBuffer();
- while ((ch = is.read()) != -1) {
- b.append((char) ch); }
-// 将Response显示于Dialog
-showDialog("上传成功" + b.toString().trim());
-// 关闭DataOutputStream
-ds.close();
- } catch (Exception e) { 
-showDialog("上传失败" + e);
- } }
-// 显示Dialog的method
-private void showDialog(String mess) 
-{ 
-new AlertDialog.Builder(this).setTitle("Message").setMessage(mess) .setNegativeButton("确定", new DialogInterface.OnClickListener() {
- public void onClick(DialogInterface dialog, int which) { } }).show();
- }
-</pre>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">//上传文件至Server的方法</span></span><br><span class="line"><span class="keyword">private</span> <span class="keyword">void</span> <span class="title function_">uploadFile</span><span class="params">(Bitmap btp)</span> &#123;</span><br><span class="line"> <span class="type">String</span> <span class="variable">end</span> <span class="operator">=</span> <span class="string">&quot;rn&quot;</span>;</span><br><span class="line"> <span class="type">String</span> <span class="variable">twoHyphens</span> <span class="operator">=</span> <span class="string">&quot;--&quot;</span>; </span><br><span class="line"><span class="type">String</span> <span class="variable">boundary</span> <span class="operator">=</span> <span class="string">&quot;*****&quot;</span>;</span><br><span class="line"><span class="keyword">try</span> &#123;</span><br><span class="line"><span class="type">URL</span> <span class="variable">url</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">URL</span>(actionUrl); </span><br><span class="line"><span class="type">HttpURLConnection</span> <span class="variable">con</span> <span class="operator">=</span> (HttpURLConnection) </span><br><span class="line">url.openConnection();</span><br><span class="line"><span class="comment">//允许Input、Output，不使用Cache</span></span><br><span class="line">con.setDoInput(<span class="literal">true</span>);</span><br><span class="line">con.setDoOutput(<span class="literal">true</span>);</span><br><span class="line">con.setUseCaches(<span class="literal">false</span>);</span><br><span class="line"><span class="comment">//设置传送的method=POST</span></span><br><span class="line">con.setRequestMethod(<span class="string">&quot;POST&quot;</span>);</span><br><span class="line"><span class="comment">//setRequestProperty</span></span><br><span class="line">con.setRequestProperty(<span class="string">&quot;Connection&quot;</span>, <span class="string">&quot;Keep-Alive&quot;</span>);</span><br><span class="line">con.setRequestProperty(<span class="string">&quot;Charset&quot;</span>, <span class="string">&quot;UTF-8&quot;</span>);</span><br><span class="line">con.setRequestProperty(<span class="string">&quot;Content-Type&quot;</span>, <span class="string">&quot;multipart/form-data;boundary=&quot;</span> + boundary);</span><br><span class="line"><span class="comment">// 设置DataOutputStream</span></span><br><span class="line"><span class="type">DataOutputStream</span> <span class="variable">ds</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">DataOutputStream</span>(con.getOutputStream());</span><br><span class="line">ds.writeBytes(twoHyphens + boundary + end);</span><br><span class="line">ds.writeBytes(<span class="string">&quot;Content-Disposition: form-data; &quot;</span> + <span class="string">&quot;name=&quot;</span>file1<span class="string">&quot;;</span></span><br><span class="line"><span class="string">filename=&quot;</span><span class="string">&quot; + picName + &quot;</span><span class="string">&quot;&quot;</span> + end); </span><br><span class="line">ds.writeBytes(end);</span><br><span class="line"><span class="comment">//取得文件的FileInputStream</span></span><br><span class="line"><span class="type">FileInputStream</span> <span class="variable">fStream</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">FileInputStream</span>(uploadFile);</span><br><span class="line"><span class="comment">// 设置每次写入1024bytes</span></span><br><span class="line"><span class="type">int</span> <span class="variable">bufferSize</span> <span class="operator">=</span> <span class="number">1024</span>;</span><br><span class="line"> <span class="type">byte</span>[] buffer = <span class="keyword">new</span> <span class="title class_">byte</span>[bufferSize];</span><br><span class="line"><span class="type">int</span> <span class="variable">length</span> <span class="operator">=</span> -<span class="number">1</span>;</span><br><span class="line"><span class="comment">// 从文件读取数据至缓冲区</span></span><br><span class="line"><span class="keyword">while</span> ((length = fStream.read(buffer)) != -<span class="number">1</span>)</span><br><span class="line">&#123;</span><br><span class="line"> <span class="comment">// 将资料写入DataOutputStream中  </span></span><br><span class="line">ds.write(buffer, <span class="number">0</span>, length);</span><br><span class="line"> &#125;</span><br><span class="line">ds.writeBytes(end);</span><br><span class="line">ds.writeBytes(twoHyphens + boundary + twoHyphens + end);</span><br><span class="line"><span class="comment">//close streams</span></span><br><span class="line">fStream.close();</span><br><span class="line">ds.flush();</span><br><span class="line"><span class="comment">// 取得Response内容</span></span><br><span class="line"><span class="type">InputStream</span> <span class="variable">is</span> <span class="operator">=</span> con.getInputStream();</span><br><span class="line"><span class="type">int</span> ch;</span><br><span class="line"><span class="type">StringBuffer</span> <span class="variable">b</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">StringBuffer</span>();</span><br><span class="line"> <span class="keyword">while</span> ((ch = is.read()) != -<span class="number">1</span>) &#123;</span><br><span class="line"> b.append((<span class="type">char</span>) ch); &#125;</span><br><span class="line"><span class="comment">// 将Response显示于Dialog</span></span><br><span class="line">showDialog(<span class="string">&quot;上传成功&quot;</span> + b.toString().trim());</span><br><span class="line"><span class="comment">// 关闭DataOutputStream</span></span><br><span class="line">ds.close();</span><br><span class="line"> &#125; <span class="keyword">catch</span> (Exception e) &#123; </span><br><span class="line">showDialog(<span class="string">&quot;上传失败&quot;</span> + e);</span><br><span class="line"> &#125; &#125;</span><br><span class="line"><span class="comment">// 显示Dialog的method</span></span><br><span class="line"><span class="keyword">private</span> <span class="keyword">void</span> <span class="title function_">showDialog</span><span class="params">(String mess)</span> </span><br><span class="line">&#123; </span><br><span class="line"><span class="keyword">new</span> <span class="title class_">AlertDialog</span>.Builder(<span class="built_in">this</span>).setTitle(<span class="string">&quot;Message&quot;</span>).setMessage(mess) .setNegativeButton(<span class="string">&quot;确定&quot;</span>, <span class="keyword">new</span> <span class="title class_">DialogInterface</span>.OnClickListener() &#123;</span><br><span class="line"> <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">onClick</span><span class="params">(DialogInterface dialog, <span class="type">int</span> which)</span> &#123; &#125; &#125;).show();</span><br><span class="line"> &#125;</span><br></pre></td></tr></table></figure>
 
-<p>请看我们的第一篇文章：<a href="http://toozhao.com/2011/06/android%E4%B8%8A%E4%BC%A0%E5%9B%BE%E7%89%87%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8server%E7%AB%AFservlet%E6%BA%90%E7%A0%81/" target="_blank">Android上传图片到服务器Server端servlet源码</a>。</p>
+<p>请看我们的第一篇文章：<a href="http://toozhao.com/2011/06/android%E4%B8%8A%E4%BC%A0%E5%9B%BE%E7%89%87%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8server%E7%AB%AFservlet%E6%BA%90%E7%A0%81/">Android上传图片到服务器Server端servlet源码</a>。</p>
 <blockquote>
 <p>android端和web 端源码下载：<a target="_blank" rel="noopener" href="http://115.com/file/bevc7e16#uploadsome.rar">http://115.com/file/bevc7e16#uploadsome.rar</a></p>
 </blockquote>
@@ -361,9 +424,26 @@ new AlertDialog.Builder(this).setTitle("Message").setMessage(mess) .setNegativeB
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>Junv
+  </li>
+  <li class="post-copyright-link">
+      <strong>本文链接：</strong>
+      <a href="https://toozhao.com/2011/06/16/android-take-photo-and-upload/" title="Android 拍照并上传图片到服务器源码">https://toozhao.com/2011/06/16/android-take-photo-and-upload/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+  </li>
+</ul>
+</div>
+
           <div class="post-tags">
-              <a href="/tags/java/" rel="tag"># java</a>
               <a href="/tags/android/" rel="tag"># android</a>
+              <a href="/tags/java/" rel="tag"># java</a>
               <a href="/tags/web/" rel="tag"># web</a>
           </div>
 
@@ -397,14 +477,14 @@ new AlertDialog.Builder(this).setTitle("Message").setMessage(mess) .setNegativeB
     <div class="footer-inner">
 
   <div class="copyright">
-    &copy; 
-    <span itemprop="copyrightYear">2025</span>
+    &copy; 2012 – 
+    <span itemprop="copyrightYear">2026</span>
     <span class="with-love">
       <i class="fa fa-heart"></i>
     </span>
     <span class="author" itemprop="copyrightHolder">Junv</span>
   </div>
-  <div class="powered-by">Powered by <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
   </div>
 
     </div>
@@ -417,15 +497,48 @@ new AlertDialog.Builder(this).setTitle("Message").setMessage(mess) .setNegativeB
     <span class="toggle-line"></span>
   </div>
   <div class="sidebar-dimmer"></div>
-  <div class="back-to-top" role="button" aria-label="Back to top">
+  <div class="back-to-top" role="button" aria-label="返回顶部">
     <i class="fa fa-arrow-up fa-lg"></i>
     <span>0%</span>
   </div>
   <div class="reading-progress-bar"></div>
+  <a role="button" class="book-mark-link book-mark-link-fixed"></a>
 
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script>
+/* 字号调节 A- / A / A+（阅读体验） */
+(function () {
+  'use strict';
+  function initFontSize() {
+    var postBody = document.querySelector('.post-body');
+    if (!postBody || document.getElementById('font-size-control')) return;
+    var bar = document.createElement('div');
+    bar.id = 'font-size-control';
+    bar.className = 'font-size-control';
+    var labels = [['A-', -1], ['A', 0], ['A+', 1]];
+    var current = 1.0;
+    labels.forEach(function (item) {
+      var btn = document.createElement('button');
+      btn.textContent = item[0];
+      btn.title = item[0] === 'A-' ? '减小字号' : item[0] === 'A+' ? '增大字号' : '恢复默认';
+      btn.addEventListener('click', function () {
+        if (item[1] === 0) current = 1.0;
+        else current = Math.min(1.4, Math.max(0.8, current + item[1] * 0.1));
+        postBody.style.fontSize = current + 'em';
+      });
+      bar.appendChild(btn);
+    });
+    document.body.appendChild(bar);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFontSize);
+  } else {
+    initFontSize();
+  }
+})();
+</script>
 
 </body>
 </html>
