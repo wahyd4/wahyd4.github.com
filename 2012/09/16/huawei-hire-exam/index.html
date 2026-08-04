@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
@@ -15,19 +15,18 @@
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"toozhao.com","root":"/","images":"/images","scheme":"Muse","darkmode":false,"version":"8.25.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"}}</script><script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/config.min.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"toozhao.com","root":"/","images":"/images","scheme":"Muse","darkmode":false,"version":"8.28.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"b2t":true,"scrollpercent":true},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":5,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="昨天下午参加了华为的上机笔试，3道题，但是答得不是很理想，回来有好好思考了一些，现在这里把相对较难的那道题分享一下。题目是这样的： 问题描述：  在给定字符串中找出单词（ “单词”由大写字母和小写字母字符构成，其他非字母字符视为单词的间隔，如空格、问号、数字等等；另外单个字母不算单词）；找到单词后，按照长度进行降序排序，（排序时如果长度相同，则按出现的顺序进行排列），然后输出到一个新的字符串中；如">
 <meta property="og:type" content="article">
 <meta property="og:title" content="华为一个字符串处理的上机题">
-<meta property="og:url" content="https://toozhao.com/2012/09/16/huawei-hire-exam/index.html">
+<meta property="og:url" content="https://toozhao.com/2012/09/16/huawei-hire-exam/">
 <meta property="og:site_name" content="大染志">
 <meta property="og:description" content="昨天下午参加了华为的上机笔试，3道题，但是答得不是很理想，回来有好好思考了一些，现在这里把相对较难的那道题分享一下。题目是这样的： 问题描述：  在给定字符串中找出单词（ “单词”由大写字母和小写字母字符构成，其他非字母字符视为单词的间隔，如空格、问号、数字等等；另外单个字母不算单词）；找到单词后，按照长度进行降序排序，（排序时如果长度相同，则按出现的顺序进行排列），然后输出到一个新的字符串中；如">
-<meta property="og:locale">
+<meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2012-09-15T14:00:00.000Z">
-<meta property="article:modified_time" content="2025-10-27T10:42:00.924Z">
+<meta property="article:modified_time" content="2026-08-03T23:42:08.899Z">
 <meta property="article:author" content="Junv">
 <meta property="article:tag" content="java">
 <meta property="article:tag" content="算法">
@@ -38,14 +37,11 @@
 <link rel="canonical" href="https://toozhao.com/2012/09/16/huawei-hire-exam/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-Hans","comments":true,"permalink":"https://toozhao.com/2012/09/16/huawei-hire-exam/","path":"2012/09/16/huawei-hire-exam/","title":"华为一个字符串处理的上机题"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://toozhao.com/2012/09/16/huawei-hire-exam/","path":"2012/09/16/huawei-hire-exam/","title":"华为一个字符串处理的上机题"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>华为一个字符串处理的上机题 | 大染志</title>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7N71TMKK99"></script>
-  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"G-7N71TMKK99","only_pageview":false,"measure_protocol_api_secret":null}</script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/third-party/analytics/google-analytics.min.js" defer></script>
 
 
 
@@ -56,34 +52,175 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/utils.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/motion.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/sidebar.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-theme-next/8.25.0/next-boot.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script><script src="/js/bookmark.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
 
   
 
 
 
 
+<style>
+/* =========================================================
+   Toozhao blog custom styles (injected via head.njk)
+   阅读体验优化 — 微信读书风格
+   ========================================================= */
+html { scroll-behavior: smooth; }
 
+/* 主内容阅读宽度 */
+.post-block, .posts-expand .post-block {
+  max-width: 760px;
+}
 
-  
+.post-title {
+  font-size: 1.7em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
 
+.post-meta { color: #999; font-size: 0.9em; }
 
+.post-body {
+  font-size: 1.05em;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+  color: #333;
+}
+.post-body p {
+  margin: 1.1em 0;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+.post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 {
+  line-height: 1.4;
+  margin-top: 1.6em;
+  margin-bottom: 0.8em;
+  font-weight: 600;
+  color: #222;
+}
+.post-body h2::before, .post-body h3::before, .post-body h4::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 0.9em;
+  background: #4a90d9;
+  border-radius: 2px;
+  margin-right: 10px;
+  vertical-align: -0.08em;
+}
+.post-body img {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  margin: 0.6em auto;
+  display: block;
+  max-width: 100%;
+}
+.post-body blockquote {
+  border-left: 4px solid #4a90d9;
+  background: rgba(74, 144, 217, 0.06);
+  margin: 1.4em 0;
+  padding: 0.8em 1.2em;
+  border-radius: 0 8px 8px 0;
+  color: #555;
+}
+.post-body blockquote p { margin: 0.4em 0; }
+.post-body a {
+  color: #2d6cdf;
+  border-bottom: 1px solid rgba(45, 108, 223, 0.3);
+  transition: color 0.2s, border-color 0.2s;
+}
+.post-body a:hover { color: #1a4fae; border-bottom-color: #1a4fae; }
+.post-body code {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.9em;
+  color: #c7254e;
+}
+.post-body table {
+  border-collapse: collapse;
+  margin: 1.2em auto;
+  font-size: 0.95em;
+}
+.post-body table th, .post-body table td {
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+}
+.post-body table th { background: #f5f7fa; font-weight: 600; }
+.post-body table tr:nth-child(even) { background: #fafbfc; }
+.post-body ul, .post-body ol { padding-left: 1.6em; margin: 0.8em 0; }
+.post-body ul li, .post-body ol li { margin: 0.35em 0; }
+.post-body hr {
+  border: none;
+  border-top: 1px dashed #ccc;
+  margin: 2em auto;
+  width: 60%;
+}
 
+/* 暗色模式（跟随系统，不依赖 NexT darkmode class） */
+@media (prefers-color-scheme: dark) {
+  body { background: #1b1f24; color: #c8cdd3; }
+  .post-body { color: #c8cdd3; }
+  .post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 { color: #e8eaed; }
+  .post-body blockquote { background: rgba(74, 144, 217, 0.1); color: #9aa5b1; }
+  .post-body code { background: rgba(255, 255, 255, 0.1); color: #e88388; }
+  .post-body table th, .post-body table td { border-color: #3a3f45; }
+  .post-body table th { background: #2d3238; }
+  .post-body table tr:nth-child(even) { background: #262a2f; }
+  .post-meta { color: #777; }
+}
 
+::selection { background: rgba(74, 144, 217, 0.25); }
+
+/* 字体调节按钮 */
+.font-size-control {
+  position: fixed;
+  right: 18px;
+  bottom: 90px;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  user-select: none;
+}
+.font-size-control button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 3px 8px;
+  opacity: 0.85;
+}
+.font-size-control button:hover { opacity: 1; }
+</style>
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
     <div class="column">
       <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
   <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar" role="button">
+    <div class="toggle" aria-label="切换导航栏" role="button">
         <span class="toggle-line"></span>
         <span class="toggle-line"></span>
         <span class="toggle-line"></span>
@@ -97,11 +234,12 @@
       <p class="site-title">大染志</p>
       <i class="logo-line"></i>
     </a>
-      <p class="site-subtitle" itemprop="description">想要玩得很 High 的程序员</p>
+      <p class="site-subtitle" itemprop="description">Junv's blog</p>
   </div>
 
   <div class="site-nav-right">
-    <div class="toggle popup-trigger" aria-label="Search" role="button">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
     </div>
   </div>
 </div>
@@ -109,12 +247,38 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives<span class="badge">308</span></a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags<span class="badge">249</span></a></li><li class="menu-item menu-item-知识图谱"><a href="https://wiki.toozhao.com/" rel="section" target="_blank"><i class="fa fa-sitemap fa-fw"></i>知识图谱</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
   </ul>
 </nav>
 
 
 
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
 
 </header>
         
@@ -124,10 +288,10 @@
     <div class="sidebar-inner sidebar-overview-active">
       <ul class="sidebar-nav">
         <li class="sidebar-nav-toc">
-          Table of Contents
+          文章目录
         </li>
         <li class="sidebar-nav-overview">
-          Overview
+          站点概览
         </li>
       </ul>
 
@@ -139,29 +303,34 @@
 
         <div class="site-overview-wrap sidebar-panel">
           <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Junv"
+      src="/images/avatar.gif">
   <p class="site-author-name" itemprop="name">Junv</p>
-  <div class="site-description" itemprop="description">Go, JavaScript, Ruby on Rails, Java,Docker, CI, CD, Photography</div>
+  <div class="site-description" itemprop="description">分享编程、运维、生活与思考</div>
 </div>
 <div class="site-state-wrap animated">
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">308</span>
-          <span class="site-state-item-name">posts</span>
+          <span class="site-state-item-count">310</span>
+          <span class="site-state-item-name">日志</span>
         </a>
-      </div>
-      <div class="site-state-item site-state-categories">
-          <a href="/categories/">
-        <span class="site-state-item-count">69</span>
-        <span class="site-state-item-name">categories</span></a>
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
         <span class="site-state-item-count">249</span>
-        <span class="site-state-item-name">tags</span></a>
+        <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
 </div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/wahyd4" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wahyd4" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
+  </div>
 
         </div>
       </div>
@@ -183,7 +352,7 @@
   
   
 
-  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-Hans">
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
     <link itemprop="mainEntityOfPage" href="https://toozhao.com/2012/09/16/huawei-hire-exam/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -193,7 +362,7 @@
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
       <meta itemprop="name" content="大染志">
-      <meta itemprop="description" content="Go, JavaScript, Ruby on Rails, Java,Docker, CI, CD, Photography">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
@@ -211,25 +380,16 @@
       <span class="post-meta-item-icon">
         <i class="far fa-calendar"></i>
       </span>
-      <span class="post-meta-item-text">Posted on</span>
+      <span class="post-meta-item-text">发表于</span>
 
-      <time title="Created: 2012-09-16 00:00:00" itemprop="dateCreated datePublished" datetime="2012-09-16T00:00:00+10:00">2012-09-16</time>
+      <time title="创建时间：2012-09-16 00:00:00" itemprop="dateCreated datePublished" datetime="2012-09-16T00:00:00+10:00">2012-09-16</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
         <i class="far fa-calendar-check"></i>
       </span>
-      <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2025-10-27 21:42:00" itemprop="dateModified" datetime="2025-10-27T21:42:00+11:00">2025-10-27</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-folder"></i>
-      </span>
-      <span class="post-meta-item-text">In</span>
-        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/java/" itemprop="url" rel="index"><span itemprop="name">java</span></a>
-        </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
     </span>
 
   
@@ -264,144 +424,7 @@
 <li>输出数据，如果没有单词输出””</li>
 </ol>
 <p>下面贴出我实现的代码，如发现有什么问题，请指出：</p>
-<pre class="brush: java; title: ; notranslate" title="">package com.toozhao.test;
-
-import java.util.HashSet;
-import java.util.Set;
-
-/**
- * {@link} http://toozhao.com
- * @author Junv
- *
- */
-public class MyWord {
-
-    /**
-     * @param args
-     */
-    public static void main(String[] args) {
-        MyWord test = new MyWord();
-        System.out
-                .println(test.process("some local buses, some1234123drivers"));
-    }
-
-    /**
-     * 将输入信息通过处理，使其满足要求。并返回
-     *
-     * @param input
-     * @return
-     */
-    public String process(String input) {
-        char[] array = input.toCharArray();
-
-        Set&lt;String&gt; list = new HashSet&lt;String&gt;();
-        int mark = 0;// 用于标记当前截断位置
-
-        boolean formerIsChar = false; // 设置上一个是否是字符
-        for (int i = 0; i &lt; array.length; i++) {
-
-            // 说明不是字母
-            if (array[i] &lt; 65 || array[i] &gt; 122
-                    || (array[i] &gt; 90 && array[i] &lt; 97)) {
-                // System.out.println(array[i]);
-
-                // 如果上一个数为字符,且单词长度不能为1
-                if (formerIsChar == true && (i!= mark+1)) {
-                    char[] temp = new char[i - mark];
-                    System.arraycopy(array, mark, temp, 0, i - mark); // 复制数组
-                    list.add(this.getStr(temp)); // 添加到list中
-
-                }
-
-                mark = i + 1; // 标记为下一个字符开始的脚标
-                formerIsChar = false;
-            } else {
-                // 说明上一个是字符
-                formerIsChar = true;
-
-                // 处理最后的字符串，即使不是非字符也需要截断
-                if (i == array.length - 1) {
-                    char[] temp = new char[i - mark + 1];
-                    System.arraycopy(array, mark, temp, 0, i - mark + 1);
-                    list.add(this.getStr(temp));
-                }
-            }
-
-        }
-
-        // 如果为空则返回空格
-        if (list.size() == 0) {
-            return "";
-        }
-
-        String[] myArray = new String[list.size()];
-        // 将list转为数组
-        list.toArray(myArray);
-        // 对数组排序
-        this.sort(myArray);
-
-        // 遍历得到结果
-        StringBuilder sb = new StringBuilder();
-        for (int j = 0; j &lt; myArray.length; j++) {
-            sb.append(myArray[j]);
-            sb.append(" ");
-        }
-        return sb.toString();
-    }
-
-    /**
-     * 将字符数组转成字符串
-     *
-     * @param charStr
-     * @return
-     */
-    public String getStr(char[] charStr) {
-        StringBuilder sb = new StringBuilder();
-        for (int i = 0; i &lt; charStr.length; i++) {
-
-            sb.append(charStr[i]);
-        }
-        return sb.toString();
-    }
-
-    /**
-     * 按照长度降序，如果长度相同，则比较谁更先出现。&lt;br&gt;
-     * 使用的是选择排序
-     * @param original
-     * @return
-     */
-    public String[] sort(String[] original) {
-
-        for (int i = 0; i &lt; original.length - 1; i++) {
-            int temp = i;
-            for (int j = i + 1; j &lt; original.length; j++) {
-                // 如果后面的长度大于前面
-                if (original[j].length() &gt; original[i].length()) {
-                    temp = j;
-                }
-
-                // 如果长度相同，则看谁出现得早
-                if (original[j].length() == original[i].length()) {
-                    if (j &gt; i) {
-                        temp = j;
-                    }
-                }
-            }
-
-            if (temp != i) {
-                String tempStr = original[i];
-                original[i] = original[temp];
-                original[temp] = tempStr;
-            }
-        }
-        return original;
-    }
-
-}
-
-</pre>
-
-<p> </p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">package</span> com.toozhao.test;</span><br><span class="line"></span><br><span class="line"><span class="keyword">import</span> java.util.HashSet;</span><br><span class="line"><span class="keyword">import</span> java.util.Set;</span><br><span class="line"></span><br><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * &#123;<span class="doctag">@link</span>&#125; http://toozhao.com</span></span><br><span class="line"><span class="comment"> * <span class="doctag">@author</span> Junv</span></span><br><span class="line"><span class="comment"> *</span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">MyWord</span> &#123;</span><br><span class="line"></span><br><span class="line">    <span class="comment">/**</span></span><br><span class="line"><span class="comment">     * <span class="doctag">@param</span> args</span></span><br><span class="line"><span class="comment">     */</span></span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> &#123;</span><br><span class="line">        <span class="type">MyWord</span> <span class="variable">test</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">MyWord</span>();</span><br><span class="line">        System.out</span><br><span class="line">                .println(test.process(<span class="string">&quot;some local buses, some1234123drivers&quot;</span>));</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="comment">/**</span></span><br><span class="line"><span class="comment">     * 将输入信息通过处理，使其满足要求。并返回</span></span><br><span class="line"><span class="comment">     *</span></span><br><span class="line"><span class="comment">     * <span class="doctag">@param</span> input</span></span><br><span class="line"><span class="comment">     * <span class="doctag">@return</span></span></span><br><span class="line"><span class="comment">     */</span></span><br><span class="line">    <span class="keyword">public</span> String <span class="title function_">process</span><span class="params">(String input)</span> &#123;</span><br><span class="line">        <span class="type">char</span>[] array = input.toCharArray();</span><br><span class="line"></span><br><span class="line">        <span class="type">Set</span> <span class="variable">list</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">HashSet</span>();</span><br><span class="line">        <span class="type">int</span> <span class="variable">mark</span> <span class="operator">=</span> <span class="number">0</span>;<span class="comment">// 用于标记当前截断位置</span></span><br><span class="line"></span><br><span class="line">        <span class="type">boolean</span> <span class="variable">formerIsChar</span> <span class="operator">=</span> <span class="literal">false</span>; <span class="comment">// 设置上一个是否是字符</span></span><br><span class="line">        <span class="keyword">for</span> (<span class="type">int</span> <span class="variable">i</span> <span class="operator">=</span> <span class="number">0</span>; i  <span class="number">122</span></span><br><span class="line">                    || (array[i] &gt; <span class="number">90</span> &amp;&amp; array[i] </span><br><span class="line">     * 使用的是选择排序</span><br><span class="line">     * <span class="meta">@param</span> original</span><br><span class="line">     * <span class="meta">@return</span></span><br><span class="line">     */</span><br><span class="line">    <span class="keyword">public</span> String[] sort(String[] original) &#123;</span><br><span class="line"></span><br><span class="line">        <span class="keyword">for</span> (<span class="type">int</span> <span class="variable">i</span> <span class="operator">=</span> <span class="number">0</span>; i  original[i].length()) &#123;</span><br><span class="line">                    temp = j;</span><br><span class="line">                &#125;</span><br><span class="line"></span><br><span class="line">                <span class="comment">// 如果长度相同，则看谁出现得早</span></span><br><span class="line">                <span class="keyword">if</span> (original[j].length() == original[i].length()) &#123;</span><br><span class="line">                    <span class="keyword">if</span> (j &gt; i) &#123;</span><br><span class="line">                        temp = j;</span><br><span class="line">                    &#125;</span><br><span class="line">                &#125;</span><br><span class="line">            &#125;</span><br><span class="line"></span><br><span class="line">            <span class="keyword">if</span> (temp != i) &#123;</span><br><span class="line">                <span class="type">String</span> <span class="variable">tempStr</span> <span class="operator">=</span> original[i];</span><br><span class="line">                original[i] = original[temp];</span><br><span class="line">                original[temp] = tempStr;</span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line">        <span class="keyword">return</span> original;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
     </div>
 
@@ -410,6 +433,23 @@ public class MyWord {
     
 
     <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>Junv
+  </li>
+  <li class="post-copyright-link">
+      <strong>本文链接：</strong>
+      <a href="https://toozhao.com/2012/09/16/huawei-hire-exam/" title="华为一个字符串处理的上机题">https://toozhao.com/2012/09/16/huawei-hire-exam/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+  </li>
+</ul>
+</div>
+
           <div class="post-tags">
               <a href="/tags/java/" rel="tag"># java</a>
               <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag"># 算法</a>
@@ -446,14 +486,14 @@ public class MyWord {
     <div class="footer-inner">
 
   <div class="copyright">
-    &copy; 
-    <span itemprop="copyrightYear">2025</span>
+    &copy; 2012 – 
+    <span itemprop="copyrightYear">2026</span>
     <span class="with-love">
       <i class="fa fa-heart"></i>
     </span>
     <span class="author" itemprop="copyrightHolder">Junv</span>
   </div>
-  <div class="powered-by">Powered by <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
   </div>
 
     </div>
@@ -466,15 +506,48 @@ public class MyWord {
     <span class="toggle-line"></span>
   </div>
   <div class="sidebar-dimmer"></div>
-  <div class="back-to-top" role="button" aria-label="Back to top">
+  <div class="back-to-top" role="button" aria-label="返回顶部">
     <i class="fa fa-arrow-up fa-lg"></i>
     <span>0%</span>
   </div>
   <div class="reading-progress-bar"></div>
+  <a role="button" class="book-mark-link book-mark-link-fixed"></a>
 
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script>
+/* 字号调节 A- / A / A+（阅读体验） */
+(function () {
+  'use strict';
+  function initFontSize() {
+    var postBody = document.querySelector('.post-body');
+    if (!postBody || document.getElementById('font-size-control')) return;
+    var bar = document.createElement('div');
+    bar.id = 'font-size-control';
+    bar.className = 'font-size-control';
+    var labels = [['A-', -1], ['A', 0], ['A+', 1]];
+    var current = 1.0;
+    labels.forEach(function (item) {
+      var btn = document.createElement('button');
+      btn.textContent = item[0];
+      btn.title = item[0] === 'A-' ? '减小字号' : item[0] === 'A+' ? '增大字号' : '恢复默认';
+      btn.addEventListener('click', function () {
+        if (item[1] === 0) current = 1.0;
+        else current = Math.min(1.4, Math.max(0.8, current + item[1] * 0.1));
+        postBody.style.fontSize = current + 'em';
+      });
+      bar.appendChild(btn);
+    });
+    document.body.appendChild(bar);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFontSize);
+  } else {
+    initFontSize();
+  }
+})();
+</script>
 
 </body>
 </html>
