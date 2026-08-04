@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 6.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog-preview/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog-preview/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/blog-preview/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/blog-preview/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/blog-preview/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"demo.junv.cc","root":"/blog-preview/","images":"/blog-preview/images","scheme":"Muse","darkmode":false,"version":"8.28.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"b2t":true,"scrollpercent":true},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/blog-preview/search.xml","localsearch":{"enable":true,"top_n_per_article":5,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/blog-preview/js/config.js" defer></script>
+
+    <meta name="description" content="昨天文章主要分享了node.js对mongodb数据的增删查改，由于mongodb本身操作脚本也是使用javascript写的，所有其实很多node.js中的很多操作方法和其脚本是差不多的，应该说相对比较简单入手吧，今天我要分享的是node.js使用mongodb中的gridfs操作文件的一些方法。  今天我们会主要用到两个模块：mongodb和node.js本身提供的fs模块，fs模块主要是no">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Node.js操作mongodb（2）——gridfs操作文件">
+<meta property="og:url" content="https://demo.junv.cc/2012/10/24/nodejs-mongodb-gridfs/">
+<meta property="og:site_name" content="大染志">
+<meta property="og:description" content="昨天文章主要分享了node.js对mongodb数据的增删查改，由于mongodb本身操作脚本也是使用javascript写的，所有其实很多node.js中的很多操作方法和其脚本是差不多的，应该说相对比较简单入手吧，今天我要分享的是node.js使用mongodb中的gridfs操作文件的一些方法。  今天我们会主要用到两个模块：mongodb和node.js本身提供的fs模块，fs模块主要是no">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://demo.junv.cc/images/2012/10/Documents-icon.png">
+<meta property="article:published_time" content="2012-10-23T13:00:00.000Z">
+<meta property="article:modified_time" content="2026-08-03T23:42:08.919Z">
+<meta property="article:author" content="Junv">
+<meta property="article:tag" content="javascript">
+<meta property="article:tag" content="mongodb">
+<meta property="article:tag" content="Node.js">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://demo.junv.cc/images/2012/10/Documents-icon.png">
+
+
+<link rel="canonical" href="https://demo.junv.cc/2012/10/24/nodejs-mongodb-gridfs/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://demo.junv.cc/2012/10/24/nodejs-mongodb-gridfs/","path":"2012/10/24/nodejs-mongodb-gridfs/","title":"Node.js操作mongodb（2）——gridfs操作文件"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>Node.js操作mongodb（2）——gridfs操作文件 | 大染志</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
+<script src="/blog-preview/js/utils.js" defer></script><script src="/blog-preview/js/sidebar.js" defer></script><script src="/blog-preview/js/next-boot.js" defer></script><script src="/blog-preview/js/bookmark.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/blog-preview/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<style>
+/* =========================================================
+   Toozhao blog custom styles (injected via head.njk)
+   阅读体验优化 — 微信读书风格
+   ========================================================= */
+html { scroll-behavior: smooth; }
+
+/* 主内容阅读宽度 */
+.post-block, .posts-expand .post-block {
+  max-width: 760px;
+}
+
+.post-title {
+  font-size: 1.7em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.post-meta { color: #999; font-size: 0.9em; }
+
+.post-body {
+  font-size: 1.05em;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+  color: #333;
+}
+.post-body p {
+  margin: 1.1em 0;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+.post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 {
+  line-height: 1.4;
+  margin-top: 1.6em;
+  margin-bottom: 0.8em;
+  font-weight: 600;
+  color: #222;
+}
+.post-body h2::before, .post-body h3::before, .post-body h4::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 0.9em;
+  background: #4a90d9;
+  border-radius: 2px;
+  margin-right: 10px;
+  vertical-align: -0.08em;
+}
+.post-body img {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  margin: 0.6em auto;
+  display: block;
+  max-width: 100%;
+}
+.post-body blockquote {
+  border-left: 4px solid #4a90d9;
+  background: rgba(74, 144, 217, 0.06);
+  margin: 1.4em 0;
+  padding: 0.8em 1.2em;
+  border-radius: 0 8px 8px 0;
+  color: #555;
+}
+.post-body blockquote p { margin: 0.4em 0; }
+.post-body a {
+  color: #2d6cdf;
+  border-bottom: 1px solid rgba(45, 108, 223, 0.3);
+  transition: color 0.2s, border-color 0.2s;
+}
+.post-body a:hover { color: #1a4fae; border-bottom-color: #1a4fae; }
+.post-body code {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.9em;
+  color: #c7254e;
+}
+.post-body table {
+  border-collapse: collapse;
+  margin: 1.2em auto;
+  font-size: 0.95em;
+}
+.post-body table th, .post-body table td {
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+}
+.post-body table th { background: #f5f7fa; font-weight: 600; }
+.post-body table tr:nth-child(even) { background: #fafbfc; }
+.post-body ul, .post-body ol { padding-left: 1.6em; margin: 0.8em 0; }
+.post-body ul li, .post-body ol li { margin: 0.35em 0; }
+.post-body hr {
+  border: none;
+  border-top: 1px dashed #ccc;
+  margin: 2em auto;
+  width: 60%;
+}
+
+/* 暗色模式（跟随系统，不依赖 NexT darkmode class） */
+@media (prefers-color-scheme: dark) {
+  body { background: #1b1f24; color: #c8cdd3; }
+  .post-body { color: #c8cdd3; }
+  .post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 { color: #e8eaed; }
+  .post-body blockquote { background: rgba(74, 144, 217, 0.1); color: #9aa5b1; }
+  .post-body code { background: rgba(255, 255, 255, 0.1); color: #e88388; }
+  .post-body table th, .post-body table td { border-color: #3a3f45; }
+  .post-body table th { background: #2d3238; }
+  .post-body table tr:nth-child(even) { background: #262a2f; }
+  .post-meta { color: #777; }
+}
+
+::selection { background: rgba(74, 144, 217, 0.25); }
+
+/* 字体调节按钮 */
+.font-size-control {
+  position: fixed;
+  right: 18px;
+  bottom: 90px;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  user-select: none;
+}
+.font-size-control button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 3px 8px;
+  opacity: 0.85;
+}
+.font-size-control button:hover { opacity: 1; }
+</style>
+
+  <noscript>
+    <link rel="stylesheet" href="/blog-preview/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/blog-preview/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">大染志</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">Junv's blog</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/blog-preview/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/blog-preview/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/blog-preview/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/blog-preview/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-about"><a href="/blog-preview/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Junv"
+      src="/blog-preview/images/avatar.gif">
+  <p class="site-author-name" itemprop="name">Junv</p>
+  <div class="site-description" itemprop="description">分享编程、运维、生活与思考</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/blog-preview/archives/">
+          <span class="site-state-item-count">311</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/blog-preview/tags/">
+        <span class="site-state-item-count">251</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/wahyd4" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wahyd4" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2012/10/24/nodejs-mongodb-gridfs/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="Node.js操作mongodb（2）——gridfs操作文件 | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          Node.js操作mongodb（2）——gridfs操作文件
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2012-10-24 00:00:00" itemprop="dateCreated datePublished" datetime="2012-10-24T00:00:00+11:00">2012-10-24</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>昨天文章主要分享了node.js对mongodb数据的增删查改，由于mongodb本身操作脚本也是使用javascript写的，所有其实很多node.js中的很多操作方法和其脚本是差不多的，应该说相对比较简单入手吧，今天我要分享的是node.js使用mongodb中的gridfs操作文件的一些方法。</p>
+<p><a href="/images/2012/10/Documents-icon.png"><img src="/images/2012/10/Documents-icon.png" title="Documents-icon"></a></p>
+<p>今天我们会主要用到两个模块：mongodb和node.js本身提供的fs模块，fs模块主要是node.js对文件处理的一些方法。首先当然是使用require。</p>
+<figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">var mongo = <span class="keyword">require</span>(<span class="string">&#x27;mongodb&#x27;</span>);</span><br><span class="line">var fs = <span class="keyword">require</span>(<span class="string">&#x27;fs&#x27;</span>);  </span><br></pre></td></tr></table></figure>
+
+<p>在mongodb提供的node.js API中主要有两种用于操作gridfs文件模块的对象：</p>
+<figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">var gridFs = new mongo.<span class="title class_">Grid</span>(db, <span class="string">&#x27;fs&#x27;</span>);</span><br><span class="line">var gridStore = new mongo.<span class="title class_">GridStore</span>(db, new mongo.<span class="title class_">Object</span>ID(), <span class="string">&#x27;w&#x27;</span>, &#123;<span class="symbol">root:</span> <span class="string">&#x27;fs&#x27;</span>&#125;);</span><br></pre></td></tr></table></figure>
+
+<p>简单说一下两种方式的区别：<br>Grid()在读写文件的时候需要将文件的所有内容读取到内存中，因此在存储大文件的时候可能会导致内存溢出。但API相对简单主要有get(),put(),和delete()方法。<br>GridStore()应该说是mongodb中GridFs的标准实现吧。可以防止内存溢出（后面说明）。API相对更加复杂，当然功能也更加强大。<br><strong>那我们首先使用Grid进行文件的读写操作，</strong>当然在操作之前我们需要新建Server、DB对象，并打开db：</p>
+<figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">var server = new mongo.<span class="title class_">Server</span>(<span class="string">&#x27;localhost&#x27;</span>, <span class="number">27017</span>, &#123;</span><br><span class="line">	<span class="symbol">auto_reconnect:</span> <span class="literal">true</span></span><br><span class="line">&#125;);</span><br><span class="line">var db = new mongo.<span class="title class_">Db</span>(<span class="string">&#x27;mydb&#x27;</span>, server);</span><br><span class="line"></span><br><span class="line">db.open(function(err, db) &#123;</span><br><span class="line">	<span class="keyword">if</span>(err) <span class="keyword">throw</span> err;</span><br><span class="line">        <span class="regexp">//do</span> some actions.</span><br><span class="line">&#125;);</span><br></pre></td></tr></table></figure>
+
+<p>这部分由于前面一篇文章已经说过这里便不再赘述。下面直接操作文件。新建一个Grid对象。</p>
+<figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">/<span class="regexp">/第一个参数为被打开的db，第二个参数为我们希望使用的存储文件的collection名称</span></span><br><span class="line"><span class="regexp">var gridFs = new mongo.Grid(db, &#x27;fs&#x27;);</span></span><br></pre></td></tr></table></figure>
+
+<p>Grid在使用put方法向mongodb数据库写入文件的时候，传入的参数为node.js中的Buffer（）（这也正是可能会导致内存溢出的原因），因此我们需要使用fs.readFileSync()读取文件存入buffer.注意这里读取文件必须使用同步操作，否则将不能读取到文件内容。</p>
+<figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line">var buffer = fs.readFileSync(<span class="string">&#x27;c://a.iso&#x27;</span>);</span><br><span class="line">	<span class="regexp">//</span>该种方式存文件需要读取所有文件信息，如果文件过大可能会导致内存溢出</span><br><span class="line">	gridFs.put(buffer, &#123;&#125;, function(err, fileInfo) &#123;</span><br><span class="line">		<span class="keyword">if</span>(!err) &#123;</span><br><span class="line">			console.log(<span class="string">&#x27;write file success!&#x27;</span>);</span><br><span class="line">		&#125;</span><br><span class="line">		/<span class="regexp">/通过ID获取文件</span></span><br><span class="line"><span class="regexp">		gridFs.get(fileInfo._id, function(err, data) &#123;</span></span><br><span class="line"><span class="regexp">			if(err) throw err;</span></span><br><span class="line"><span class="regexp">			/</span><span class="regexp">/使用nodejs 原生fs api写入文件到硬盘</span></span><br><span class="line"><span class="regexp">			fs.writeFile(&#x27;c:\\my.iso&#x27;, data, &#x27;utf-8&#x27;, function(err) &#123;</span></span><br><span class="line"><span class="regexp">				if(!err) &#123;</span></span><br><span class="line"><span class="regexp">					console.log(&#x27;write file to local file system succeed!&#x27;);</span></span><br><span class="line"><span class="regexp">				&#125;</span></span><br><span class="line"><span class="regexp">			&#125;);</span></span><br><span class="line"><span class="regexp">		&#125;)</span></span><br><span class="line"><span class="regexp">	&#125;);</span></span><br></pre></td></tr></table></figure>
+
+<p>put()方法的第一个参数为buffer，第二个参数为文件的一些属性，将保存到mongodb中，这里我们不写，系统将自动填写相关信息，第三个是回调函数，我们可以从回调函数中获取到我们刚才保存的文件的相关信息。<br>get()方法，即是通过mongodb中文件的_id参数去获取文件。并在回调函数中返回文件内容。<br>最后我们再使用fs.writeFile()，来讲获取到的数据写入外部文件即可。其中的第三个参数，通常我们可以省略。系统模式会设置为utf-8。</p>
+<p><strong>下面使用GridStore（）的方式来存储文件。</strong></p>
+<figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br></pre></td><td class="code"><pre><span class="line">var gridStore = new mongo.<span class="title class_">GridStore</span>(db, new mongo.<span class="title class_">Object</span>ID(), <span class="string">&#x27;w&#x27;</span>, &#123;<span class="symbol">root:</span> <span class="string">&#x27;fs&#x27;</span>&#125;);</span><br><span class="line"><span class="string">``</span><span class="string">`  </span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">解释一下这几个参数，第一个为你的DB对象，第二个需要传入一个mongodb的ObjectId对象，因此我们需要自动生成一个，第三个是模式，她有三个选择：</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">&gt; 1.  r    读模式，文件只能被读取，不能被修改</span></span><br><span class="line"><span class="string">&gt; 2.  w  写模式，可以读写，已存在的文件会被覆盖。</span></span><br><span class="line"><span class="string">&gt; 3.  w+ 编辑模式，这个具体我不太清楚，应该是比w更高，也就是说不仅可以去写吧。</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">这里由于我们是向数据库写入文件，当然至少得w模式。</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">最后一个参数你要选择用于存储文件的collection，系统默认是fs,因此这个我们也可以不写。</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">`</span><span class="string">``</span> ruby  </span><br><span class="line">gridStore.writeFile(<span class="string">&#x27;c://a.iso&#x27;</span>, function(err, fileInfo) &#123;</span><br><span class="line">		<span class="keyword">if</span>(err) <span class="keyword">throw</span> err;</span><br><span class="line">		console.log(fileInfo);</span><br><span class="line">		<span class="regexp">//</span>新建一个gridstore用于读取文件</span><br><span class="line">		var readGrid = new mongo.<span class="title class_">GridStore</span>(db, fileInfo._id, <span class="string">&#x27;r&#x27;</span>);</span><br><span class="line">		readGrid.open(function(err, gridStore) &#123;</span><br><span class="line">			<span class="regexp">//</span>读取数据</span><br><span class="line">			readGrid.read(function(err, data) &#123;</span><br><span class="line">				<span class="regexp">//</span>写入到本地文件系统</span><br><span class="line">				fs.writeFile(<span class="string">&#x27;c:\\myaaa.iso&#x27;</span>, data, function(err) &#123;</span><br><span class="line">					<span class="keyword">if</span>(!err) &#123;</span><br><span class="line">						console.log(<span class="string">&#x27;write file to local file system succeed!&#x27;</span>);</span><br><span class="line">					&#125;</span><br><span class="line">				&#125;);</span><br><span class="line">				db.close();</span><br><span class="line">			&#125;);</span><br><span class="line">		&#125;);</span><br><span class="line">	&#125;);</span><br></pre></td></tr></table></figure>
+
+<p>这个wrtieFile（)是把外部文件存入到mongodb的数据库 中，和fs.writeFile()是相反的，这个需要注意。其本身使用是比较简单的。<br>当然后面我们需要从mongodb数据库中读出文件，于是新建了一个模式为“r”的GridStore。<br>open函数，mongodb官方的解释是：<br>Opens the file from the database and initialize this object. Also creates a new one if file does not exist.<br>这里我们当然是从数据库中打开这个文件，并初始化这个对象。<br>然后在使用read读取数据，并使用fs.writeFile（)写入外部函数。</p>
+<p>完整代码下载：</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/wahyd4/node.js-mongodb-demo">https://github.com/wahyd4/node.js-mongodb-demo</a></p>
+<p>参考资料：</p>
+<p><a target="_blank" rel="noopener" href="http://nodejs.org/api/fs.html">http://nodejs.org/api/fs.html</a></p>
+<p><a target="_blank" rel="noopener" href="http://mongodb.github.com/node-mongodb-native/api-generated/gridstore.html">http://mongodb.github.com/node-mongodb-native/api-generated/gridstore.html</a></p>
+<p><a target="_blank" rel="noopener" href="http://mongodb.github.com/node-mongodb-native/api-articles/nodekoarticle2.html">http://mongodb.github.com/node-mongodb-native/api-articles/nodekoarticle2.html</a></p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>Junv
+  </li>
+  <li class="post-copyright-link">
+      <strong>本文链接：</strong>
+      <a href="https://demo.junv.cc/2012/10/24/nodejs-mongodb-gridfs/" title="Node.js操作mongodb（2）——gridfs操作文件">https://demo.junv.cc/2012/10/24/nodejs-mongodb-gridfs/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+  </li>
+</ul>
+</div>
+
+          <div class="post-tags">
+              <a href="/blog-preview/tags/javascript/" rel="tag"># javascript</a>
+              <a href="/blog-preview/tags/mongodb/" rel="tag"># mongodb</a>
+              <a href="/blog-preview/tags/Node-js/" rel="tag"># Node.js</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/blog-preview/2012/10/23/nodejs-mongo-one/" rel="prev" title="Node.js操作Mongodb(1)">
+                  <i class="fa fa-angle-left"></i> Node.js操作Mongodb(1)
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/blog-preview/2012/11/09/install-postgresql-with-linux/" rel="next" title="linux安装配置postgresql">
+                  linux安装配置postgresql <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 2012 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Junv</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+  <a role="button" class="book-mark-link book-mark-link-fixed"></a>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script>
+/* 字号调节 A- / A / A+（阅读体验） */
+(function () {
+  'use strict';
+  function initFontSize() {
+    var postBody = document.querySelector('.post-body');
+    if (!postBody || document.getElementById('font-size-control')) return;
+    var bar = document.createElement('div');
+    bar.id = 'font-size-control';
+    bar.className = 'font-size-control';
+    var labels = [['A-', -1], ['A', 0], ['A+', 1]];
+    var current = 1.0;
+    labels.forEach(function (item) {
+      var btn = document.createElement('button');
+      btn.textContent = item[0];
+      btn.title = item[0] === 'A-' ? '减小字号' : item[0] === 'A+' ? '增大字号' : '恢复默认';
+      btn.addEventListener('click', function () {
+        if (item[1] === 0) current = 1.0;
+        else current = Math.min(1.4, Math.max(0.8, current + item[1] * 0.1));
+        postBody.style.fontSize = current + 'em';
+      });
+      bar.appendChild(btn);
+    });
+    document.body.appendChild(bar);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFontSize);
+  } else {
+    initFontSize();
+  }
+})();
+</script>
+
+</body>
+</html>

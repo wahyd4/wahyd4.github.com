@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 6.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog-preview/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog-preview/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/blog-preview/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/blog-preview/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/blog-preview/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"demo.junv.cc","root":"/blog-preview/","images":"/blog-preview/images","scheme":"Muse","darkmode":false,"version":"8.28.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"b2t":true,"scrollpercent":true},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/blog-preview/search.xml","localsearch":{"enable":true,"top_n_per_article":5,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/blog-preview/js/config.js" defer></script>
+
+    <meta name="description" content="分享编程、运维、生活与思考">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大染志">
+<meta property="og:url" content="https://demo.junv.cc/page/24/">
+<meta property="og:site_name" content="大染志">
+<meta property="og:description" content="分享编程、运维、生活与思考">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:author" content="Junv">
+<meta property="article:tag" content="junv, wahyd4, blog, toozhao, 大染志">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://demo.junv.cc/page/24/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":true,"isPost":false,"lang":"zh-CN","comments":"","permalink":"","path":"page/24/index.html","title":""}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>大染志</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
+<script src="/blog-preview/js/utils.js" defer></script><script src="/blog-preview/js/sidebar.js" defer></script><script src="/blog-preview/js/next-boot.js" defer></script><script src="/blog-preview/js/bookmark.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/blog-preview/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<style>
+/* =========================================================
+   Toozhao blog custom styles (injected via head.njk)
+   阅读体验优化 — 微信读书风格
+   ========================================================= */
+html { scroll-behavior: smooth; }
+
+/* 主内容阅读宽度 */
+.post-block, .posts-expand .post-block {
+  max-width: 760px;
+}
+
+.post-title {
+  font-size: 1.7em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.post-meta { color: #999; font-size: 0.9em; }
+
+.post-body {
+  font-size: 1.05em;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+  color: #333;
+}
+.post-body p {
+  margin: 1.1em 0;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+.post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 {
+  line-height: 1.4;
+  margin-top: 1.6em;
+  margin-bottom: 0.8em;
+  font-weight: 600;
+  color: #222;
+}
+.post-body h2::before, .post-body h3::before, .post-body h4::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 0.9em;
+  background: #4a90d9;
+  border-radius: 2px;
+  margin-right: 10px;
+  vertical-align: -0.08em;
+}
+.post-body img {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  margin: 0.6em auto;
+  display: block;
+  max-width: 100%;
+}
+.post-body blockquote {
+  border-left: 4px solid #4a90d9;
+  background: rgba(74, 144, 217, 0.06);
+  margin: 1.4em 0;
+  padding: 0.8em 1.2em;
+  border-radius: 0 8px 8px 0;
+  color: #555;
+}
+.post-body blockquote p { margin: 0.4em 0; }
+.post-body a {
+  color: #2d6cdf;
+  border-bottom: 1px solid rgba(45, 108, 223, 0.3);
+  transition: color 0.2s, border-color 0.2s;
+}
+.post-body a:hover { color: #1a4fae; border-bottom-color: #1a4fae; }
+.post-body code {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.9em;
+  color: #c7254e;
+}
+.post-body table {
+  border-collapse: collapse;
+  margin: 1.2em auto;
+  font-size: 0.95em;
+}
+.post-body table th, .post-body table td {
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+}
+.post-body table th { background: #f5f7fa; font-weight: 600; }
+.post-body table tr:nth-child(even) { background: #fafbfc; }
+.post-body ul, .post-body ol { padding-left: 1.6em; margin: 0.8em 0; }
+.post-body ul li, .post-body ol li { margin: 0.35em 0; }
+.post-body hr {
+  border: none;
+  border-top: 1px dashed #ccc;
+  margin: 2em auto;
+  width: 60%;
+}
+
+/* 暗色模式（跟随系统，不依赖 NexT darkmode class） */
+@media (prefers-color-scheme: dark) {
+  body { background: #1b1f24; color: #c8cdd3; }
+  .post-body { color: #c8cdd3; }
+  .post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 { color: #e8eaed; }
+  .post-body blockquote { background: rgba(74, 144, 217, 0.1); color: #9aa5b1; }
+  .post-body code { background: rgba(255, 255, 255, 0.1); color: #e88388; }
+  .post-body table th, .post-body table td { border-color: #3a3f45; }
+  .post-body table th { background: #2d3238; }
+  .post-body table tr:nth-child(even) { background: #262a2f; }
+  .post-meta { color: #777; }
+}
+
+::selection { background: rgba(74, 144, 217, 0.25); }
+
+/* 字体调节按钮 */
+.font-size-control {
+  position: fixed;
+  right: 18px;
+  bottom: 90px;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  user-select: none;
+}
+.font-size-control button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 3px 8px;
+  opacity: 0.85;
+}
+.font-size-control button:hover { opacity: 1; }
+</style>
+
+  <noscript>
+    <link rel="stylesheet" href="/blog-preview/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/blog-preview/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <h1 class="site-title">大染志</h1>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">Junv's blog</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/blog-preview/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/blog-preview/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/blog-preview/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/blog-preview/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-about"><a href="/blog-preview/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Junv"
+      src="/blog-preview/images/avatar.gif">
+  <p class="site-author-name" itemprop="name">Junv</p>
+  <div class="site-description" itemprop="description">分享编程、运维、生活与思考</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/blog-preview/archives/">
+          <span class="site-state-item-count">311</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/blog-preview/tags/">
+        <span class="site-state-item-count">251</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/wahyd4" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wahyd4" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/09/19/tencent/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/09/19/tencent/" class="post-title-link" itemprop="url">送腾讯企业邮箱邀请码啦！</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-09-19 00:00:00" itemprop="dateCreated datePublished" datetime="2010-09-19T00:00:00+10:00">2010-09-19</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>作者：Junv</p>
+<p>前几天在网友那里要到的腾讯企业邮箱邀请码，绑定了我的域名。感觉还不错，但是现在腾讯企业邮箱只支持邀请的方式去使用。</p>
+<p>现在我有30个邀请名额，请各位需要邀请码的朋友们，在下面留言吧，我会尽快送上邀请码的！</p>
+<p>下面是关于腾讯企业邮箱的一些参数。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>附：腾讯企业邮箱功能速览</td>
+<td></td>
+</tr>
+<tr>
+<td>独立邮箱帐号数</td>
+<td></td>
+</tr>
+</tbody></table>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">200个</span><br></pre></td></tr></table></figure>
+
+<p>| 多域名支持 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">5个</span><br></pre></td></tr></table></figure>
+
+<p>| 邮箱容量 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">无限制</span><br></pre></td></tr></table></figure>
+
+<p>| 企业网盘 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">2GB，内部共享</span><br></pre></td></tr></table></figure>
+
+<p>| 普通附件 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">50 MB</span><br></pre></td></tr></table></figure>
+
+<p>| 超大附件 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">1 GB/每个帐号</span><br></pre></td></tr></table></figure>
+
+<p>| 短信支持 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">来信提醒、备忘提醒</span><br></pre></td></tr></table></figure>
+
+<p>| 全球互通、南北互联 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">国内外10多个城市架设服务器</span><br></pre></td></tr></table></figure>
+
+<p>| 防病毒 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">卡巴斯基防病毒引擎</span><br></pre></td></tr></table></figure>
+
+<p>| 反垃圾功能 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">系统级反垃圾过滤，支持企业自定义黑白名单</span><br></pre></td></tr></table></figure>
+
+<p>| 多种方式访问 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">网页、POP3/SMTP、IMAP</span><br></pre></td></tr></table></figure>
+
+<p>| 支持SSL |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">全程SSL</span><br></pre></td></tr></table></figure>
+
+<p>| 企业内部信息通知 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">支持公告板和邮件群发</span><br></pre></td></tr></table></figure>
+
+<p>| 帐号自主管理 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">支持批量导入、邮件群组、分级管理</span><br></pre></td></tr></table></figure>
+
+<p>| 企业地址本 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">多级组织架构管理</span><br></pre></td></tr></table></figure>
+
+<p>| 日志管理 |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">用户和管理员登录及常用操作记录</span><br></pre></td></tr></table></figure>
+
+<p>| 企业LOGO |</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">支持自定义</span><br></pre></td></tr></table></figure>
+
+<p><a href="/images/2010/09/qiye.png"><img src="/images/2010/09/qiye-300x150.png" title="qiye"></a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/09/18/a-new-begins/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/09/18/a-new-begins/" class="post-title-link" itemprop="url">一个全新的开始</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-09-18 00:00:00" itemprop="dateCreated datePublished" datetime="2010-09-18T00:00:00+10:00">2010-09-18</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>我们想大声的宣布大染志今天上线啦！！！  </p>
+<p>希望大家可以经常来我们的网站常来看看，我们会尽量每天一篇文章的速度进行网站更新，而且我们在周末的时候还会有专题奉献给大家，另外我们还有一种“核武器”，到时候大家就知道了，所以大家一定要来看哦！</p>
+<p>关于我们的成员，我们是一群在校大学生！</p>
+<p>我们希望借此得到锻炼，当然如果可以获得一些Money,当然更好啊！</p>
+<p>总之，大家的支持是我们最大的动力！</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/08/02/%E6%89%8D%E6%98%8E%E7%99%BD/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/08/02/%E6%89%8D%E6%98%8E%E7%99%BD/" class="post-title-link" itemprop="url">才明白</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-08-02 00:39:00" itemprop="dateCreated datePublished" datetime="2010-08-02T00:39:00+10:00">2010-08-02</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>最近在用wordpress 建网站，看到异次元那样的网站同样是用wordpress开发的，而且又赚人气又赚钱，真的是羡慕嫉妒。自己想要去网上找个如意的主题，搜便了整个网络却也找不到合适的。我的网站主题也换了几个了，始终感觉不好～</p>
+<p>想要自己动手做主题也，才明白自己只是啥子都会点，啥子都不精。万斤油～</p>
+<p>才明白人生往往前面都是杯具，而洗具都是自己创造出来的！</p>
+<p><a target="_blank" rel="noopener" href="http://www.junv.info/">http://www.junv.info</a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/07/28/2010%E6%9A%91%E5%81%87%E7%9C%8B%E8%BF%87%E7%9A%84%E7%94%B5%E5%BD%B1/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/07/28/2010%E6%9A%91%E5%81%87%E7%9C%8B%E8%BF%87%E7%9A%84%E7%94%B5%E5%BD%B1/" class="post-title-link" itemprop="url">2010暑假看过的电影</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-07-28 00:26:00" itemprop="dateCreated datePublished" datetime="2010-07-28T00:26:00+10:00">2010-07-28</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>霸王</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/07/25/%E6%88%91%E6%83%B3%E5%86%99%E6%B4%8B%E6%B4%8B%E6%B4%92%E6%B4%925000%E5%AD%97/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/07/25/%E6%88%91%E6%83%B3%E5%86%99%E6%B4%8B%E6%B4%8B%E6%B4%92%E6%B4%925000%E5%AD%97/" class="post-title-link" itemprop="url">我想写洋洋洒洒5000字</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-07-25 01:03:00" itemprop="dateCreated datePublished" datetime="2010-07-25T01:03:00+10:00">2010-07-25</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>其实已经很久没有写关于我自己的日志了，起因哎，就是我又误打误撞的进了某人的博客大巴，也是第一次晓得有个这个东西（从技术上说，博客大巴毫无新意！反正我感觉是一个垃圾的IT产物。所以如果某某你看到这个日志[估计概论是0.0001]并且猜到了那是你。如果你想写个人博客，我推荐你用wordpress!），好奇的眼光，我就不知不觉看了很多。我就又觉得自己很贱，真的有点贱，我想留言也，但是我又怕别个晓得我是哪个,恰好博客大巴又不能够游客留言。我想了想还是算了吧。我在这一点永远都是那么的不好意思！！即使过了那么多年。看这个博客不打紧，倒是让我浮想联翩，看的时候还在一边和瓜西西说话，瓜西西今天心情也不好，她还是一如既往的固执。我真的是万种情怀欲喷涌而出，纵使金汤大堤也无济于事。</p>
+<p>       老实说我不晓得从哪里开头。想要写的东西太多了，以前很多东西不想写，不敢写，毕竟QQ上面都是我认得的人。老实说我又不是那种一直想把它一直埋进坟墓的人。但是今天也不会完完全全的都写出来，只是肯定会尽可能多吧！</p>
+<p>        首先还是说哈这个暑假嘛，本来最初打算是说希望可以在成都找一个IT公司当暑假工，但是在校期间想了想，觉得这样的可能性几乎为零。后面哎，由于的寝室的同学大家都要回家，我自己又是一个极度怕寂寞的人，所以自成都大暑假工的几乎也泡汤了。下策则是在南充找一个卖电脑的打工。那天下午，我磨磨蹭蹭的走到文化路最大一家卖联想电脑的门口。我站在了白湖公园的对面，其实这是我第一次去推销自己。我真的紧张啊，我不敢转过头走进去，于是我首先选择了去旁边小卖部买了瓶矿泉水，希望可以缓解紧张。我几乎快把那瓶水喝完了。最后我还在在自己内心的强压下，迈出了走向成熟，走向男人的一步。我走了进去，向店员说了我的来意，被引到了那个矮不拉几的谢经理那里。我问他们是否需要招人，他们表示他们不招暑假工。</p>
+<p>      我说：“”谢经理，我有一些关于卖电脑的见解，你可不可以听完之后再做决定呢？‘’</p>
+<p>      他说:’’’好嘛！’’</p>
+<p>      我紧张的开始结巴的说了：“我觉得我们建一个网站来推荐我们这个店，毕竟南充这样做的卖电脑的还没有。这样就比其他商家多了一个途径。2。现在暑假很多买电脑的都是高中毕业生，或者大学生，然后我们可以针对他们，提供东西。比如针对女生，我们可以在电脑里面内置很多电影，和韩剧等电视剧。针对大学生，比如是计算机系的，我们可以为他们提供很多计算机相关的教程。这些都是很珍贵的资源。 还有针对喜欢玩游戏的，我们还可以内置很多单机游戏。还有就是我们可以内置很多大学里面用得到的软件。这些都是我作为一个计算机专业学生很在行的。”（我终于明白，其实他们这些招聘的都是不看你的，把脸偏向一边。）</p>
+<p>       他说：“你说的这个可以，但是我们真的不需要暑假工。”然后他问了我我希望的工资，我本来之前想的是1000，结果这个时候根本不敢说1000便说的800。</p>
+<p>       结果他说：“我们真的不需要。”</p>
+<p>      我见势不妙就忙说：“如果，不计较工资哎？”我反复强调我更看重的是希望可以在这之中得到锻炼，赚钱是其次（老实话，这两个都重要。因为我的M9啊！）。</p>
+<p>      他最后还是说：“你明天给我打电话嘛，工资500元一月，卖一台电脑提成15元！”</p>
+<p>     我就很懊恼的走出来了！后面有去了一家问了问。仍然是“我们不招暑假工！”</p>
+<p>     还没等我说话，她就说：“不好意思，我们真的不好意思！”我顿时呆呆的站在那，反应了很一哈才回过神来。灰溜溜的走出去。</p>
+<p>    后面还有一家熟人。。结果我自己放弃了。在公交车上，我就觉得，我纳闷觉得自己连检狗粪的都不如，自己就是被剥削的低价劳动力。所以才有了后面的那句我就是饿死也不做低价劳动力的话。</p>
+<p>     人生的第一次自己去找工作，真的太打击人了！我想说，我这辈子一定要做一个技术大牛！</p>
+<p>      后面我就觉得自己应该好生利用这个暑假，学习自己的专业课。不出意外，对于我，永远是说的比做的好。我是看到一样好东西就想学一样。</p>
+<p>     回来后，我的电脑里面下了很多教程。</p>
+<p>    j2ee，css    javascript  google app    android  ps ubuntu  光是Java的教程都是很多家的。为此我删了硬盘的一些东西，专门为他们腾出空间.然而到现在呢，确实我还是看了一一些了，把servlet看了，jsp html  看了。ps ，ubuntu 看了点.很多东西都看了点，但是了。，实际上我实际操作得比较少。也许这就是为啥子有些人觉得我好像懂很多，也许就是因为我啥子都是懂点点皮毛。我想说啊。我的暑假自学的路还很长啊。每次在网上逛的时候，看到那些技术大牛前辈，基本上技术上可以呼风唤雨，当然不愁工资哦。（根据我暑假在网上看到的，只要你能力够高，一切皆可以想象，所有都在于自己的努力， 男人们！）还有几个应该和我差不多的学生，他们都在这条路上混的很不错，有点已经成了商人了，有的写的博客的广告业赚了很多钱。再看看我自己，老实说我的第一个网站还是很早的，当时是一个论坛。然后曾经专门为某某写过一个网站，里面放上照片，但是从来几乎没人知道。（何小妹晓得）当时才高一，那个网站提供商又是美国的，当时还是正佩服自己的能力，可是现在呢？我是啥。。。我啥都不是。。。在普通不得，SSD课程扪心自问，除了自己做了一些选择题还做了啥，浪费了没门课的200块钱。也许是大环境使然。哎，太多原因了。还有……..（算了吧，关于SSD3我不想抱怨了，关于SSD3的老师我也不想抱怨了，谢谢你打的90分，但我从来不觉得那是我应得的！）很多事情不是我们本人可以解决的，是世界，社会，家庭，自我，多方面因素的结合体。我们不能改变。</p>
+<p>        说说我的情路历程吧，老实说我觉得我真的还是经历了不少。初中，那时候根本不懂爱，说是暗恋当然也貌似有点牵强，但是说什么也没有，更是wrong!记得初中的时候一个偶然的机会，为赵某某说：“和你一起骑车的那是哪个啊？长得还多乖的多瓦？”</p>
+<p>       于是这样我就认得了WY，老实说WY的脸那个时候确实圆嘟嘟的，还是比较乖。后面我们就通过QQ聊起了。不晓得啥子原因，每次见到她的时候自己就会不好意思，想要避开。但是那肯定又不是爱，好像觉得自己比较卑微。于是才有每次上午课间操，会东盯西盯看碰到没，要是在周围，还是散开点好。其实很邪门是，初中这么久我们一直没有面对面说过话，只是在视频上。现在想起来，真的不晓得自己当时是纳闷想的，直道现在，我们也没面对面说过话，老实说真的很遗憾！还不晓得啥子时候可以弥补这么错误！但是we are friends!</p>
+<p>       到了高中，到了南高。这才是真的的情窦初开。第一次见到W是在南高体育馆你旁边，当时我们在排练会操表演。其实最开始进入我印象的是她那特别的走路的姿态，确实在我之前，以后都没碰到。当无意间看到她转头后，那一瞬间现在是想不起来啥子感觉了，反正就被那气质所迷倒了，这一辈子都不会忘记的。格子衬衣（好像是），双肩背包，黑色框眼镜，牛仔裤？她算是比较高的，在里面，反正至少不会埋没在其中。后面通过张零涛叫他去问名字，结果他却给我弄来一假名字，若不是在食堂通过同学的同学得知她的真实姓名，不知道后面会发生什么。后面有晓得了她的手机号码。其实这三年里面对我来说感觉很多很多东西，远远不是这三言两语可以说出来。但是可以说的，对我很不好意思，在她面前有点自卑的我做了些啥，就是断断续续的发短信，然后找到断断续续的打击，断断续续的思念。哎，晓得我当时在想些啥子哦。其实我拥有的就是当时她在我们教师期中考试，然后通过纸条留下的只言片语。透露出来的不是很好的字迹，但是又是很符合女生字迹。身边的所有人都不觉得她漂亮，但是就是那种感觉，说不出来，但是绝对又是回味无穷的。总的来说对于她，我几乎不敢正视她，在学校里面碰到了，我也会尽量多避开。我不晓得我当时这样表现。。。。。反正有些东西。。永远是忘不掉的，就姑且当做仅有的懵懂的暗恋啊！老实说是他毁了我的高中生涯。这个东西，绝对不是我的文字可以描述得清楚。</p>
+<p>         大学我只想说瓜西西。记得我们相识在平安夜，我们还坐在嘤鸣湖边摆龙门阵。你送我苹果，你向我倾诉你们media center 的 种种，你的倾向被我察觉，我无情的否定了（那个肯定和当时已经认识XJ有关）。</p>
+<p>      但是翻过一年，情况就都变了，这就是柳暗花明。我们再一次见面，我们短信，我们QQ，我们一起去看电影，我们一起吃饭，我们一起去逛超市，我们一起去唱歌，</p>
+<p>      we are fall in 那个（哈哈）!</p>
+<p>      我们还一起去成都西边那个地方…..</p>
+<p>     到现在你是最关心我的人（除开我的的亲人），也是最把我当猪喂的人！</p>
+<p>     只是你偶尔有点在我面前不谦虚，是不是固执！我们两个都固执到一起去了哦。。。嘿嘿，哈哈！</p>
+<p>     瓜西西……</p>
+<p>    we both 瓜西西！</p>
+<p>（。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。待续）</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/07/19/hello,Linux%EF%BC%81/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/07/19/hello,Linux%EF%BC%81/" class="post-title-link" itemprop="url">hello,Linux！</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-07-19 01:17:00" itemprop="dateCreated datePublished" datetime="2010-07-19T01:17:00+10:00">2010-07-19</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>首先承认我自己是一个很~~的人（也许我自己都不晓得怎么形容，今天还在搞这个，也许明天就在搞那个了），今天我重新耍起了虚拟机，安上了Ubuntu 10.4 的系统，就在写文章的时候，电脑里面另一个系统MAC OSX（苹果机系统）也快下好了。（其实很多人，包括本人一直都是敬苹果而远之的。因为一是苹果的所有东西都很贵，当然也包括MAC；其次是如果将MAC OSX安装在一般电脑上，安装很多芯片稍微好的电脑都可以安装，但是很致命的是它的很多驱动都不能正常工作在你的电脑上，其实很可能包括声卡，显卡就更不说了，你只能用intel的集成显卡。所有基于这两点原因，我们望而却步了。但是，今天偶然网上看资料，用虚拟机装MAC应该是可行的，前提是你的芯片支持虚拟化。就像intel的广告说的：英特尔，强劲电脑的芯！好像跑远了，现在又拉回来吧。）</p>
+<p>        其实虚拟机对我们很有用，当然对我们学软件的也很重要。维基百科里面对虚拟机的定义是：<strong>虚拟机</strong>（Virtual Machine），在<a target="_blank" rel="noopener" href="http://zh.wikipedia.org/zh-cn/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6">计算机科学</a>中的<a target="_blank" rel="noopener" href="http://zh.wikipedia.org/w/index.php?title=%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84&action=edit&redlink=1" title="%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84&amp;action=edit&amp;redlink=1">体系结构</a>里，是指一种特殊的<a target="_blank" rel="noopener" href="http://zh.wikipedia.org/zh-cn/%E8%BD%AF%E4%BB%B6">软件</a>，他可以在<a target="_blank" rel="noopener" href="http://zh.wikipedia.org/zh-cn/%E7%B3%BB%E7%BB%9F%E5%B9%B3%E5%8F%B0">计算机平台</a>和<a target="_blank" rel="noopener" href="http://zh.wikipedia.org/w/index.php?title=%E7%B5%82%E7%AB%AF%E7%94%A8%E6%88%B6&action=edit&redlink=1" title="%E7%B5%82%E7%AB%AF%E7%94%A8%E6%88%B6&amp;action=edit&amp;redlink=1">终端用户</a>之间建立一种环境，而终端用户则是基于这个软件所建立的环境来操作<a target="_blank" rel="noopener" href="http://zh.wikipedia.org/zh-cn/%E8%BD%AF%E4%BB%B6">软件</a>。在计算机科学中，虚拟机是指可以像真实机器一样运行程序的计算机的软件实现。用大白话说就是，你可以一台电脑装几种系统，如果你的电脑芯片和内存允许的话，你可以同时几个系统，那场面甚是壮观（我目前跑的是两个系统，我的内存是2G，有时当内存占用达到80%，以上是就开始反应有点迟钝了。CPU倒没有吃不消的反应。）。此外你运行几个不同的系统可能体会到不同的操作体验，个人觉得现在ubuntu的界面（10.04）已经做得足够好了，和windows 7的差别是很大，只是里面的软件不多，游戏更是几乎没有。当然这里还有一个很隐晦的说话，对于一些怕中毒的人来说，用虚拟机看XX，即使中毒也没关系，我将它删掉，再重新装一个就好，对我电脑本身没有任何影响。（我倒是觉得，其实现在只要具备一定的知识和杀毒软件，不会那么容易中毒吧！）当然我们也可以追求更高的享受，把苹果机的系统拿来体验，让我们买不起的人也享受，也算是先进了一回吧！</p>
+<p>        Linux系统里面Ubuntu算是现在做得最好的系统之一吧，无论是界面的漂亮程度还是使用方便性上。其实早在Ubuntu 10.04刚出来的时候我就下载好了，并安装上了，但是当时就遇到一个很困扰我的问题，在登录界面的时候不能输入密码，当时不论怎么弄，始终都不行，于是我的抢先体验Ubuntu 10.04之旅算是戛然而止了。后面又装了red hat的系统，没怎么用，感觉没有Ubuntu 漂亮。昨天无意间在网上看到解决不能输入密码的问题的资料，于是便再一次运行，我使用虚拟键盘登录，果然成功了。但是不会取得root权限，所以在登录界面只能用虚拟键盘，物理键盘仍不能使用。使用了一天，我觉得好像Ubuntu 10.04和9.10界面没多大区别。但是内在我就不是很清楚了，毕竟我也是菜鸟级的。但是对于开发来说，其实很多东西Linux 系统下的软件都有。这个相对于windows 没多少落后。而且，我们学J2EE这些构建java服务器，很多公司和机构这些都是用Linux来构建服务器，所以掌握Linux的技术还是很必须的，如果学PHP的话，LAMP就是非常重要了。用Linux 来架构服务器可以节约很多资金，而且安全漏洞还少很多。</p>
+<p>        我这次用的ubuntu是全英文的界面，想过要用中文界面，但是又想，其实所谓的中文界面也只不过是翻译了菜单而已，很鸡肋。所以我还是选择了全英文界面。当然我很快装上了我最喜欢的浏览器Chrome（最爱chrome的快速和简洁漂亮的界面，还有你可以随时随地同步你的书签等信息。）,还有QQ（腾讯的QQ可以说是世界上最好的IM软件，这点毋庸置疑！虽然这里面QQ的功能很鸡肋。）</p>
+<p><img src="http://img.bimg.126.net/photo/KNYU0r4Lko-35QzNOAKY0w==/5671720780721238113.jpg" alt="hello,Linux！ - wahyd4 - 龙的博客" title="hello,Linux！ - wahyd4 - 龙的博客"></p>
+<p>照片描述：Ubuntu的菜单界面</p>
+<p><img src="http://img.bimg.126.net/photo/XjQxuTlNuGgtMErmlIQJVw==/5671720780721238114.jpg" alt="hello,Linux！ - wahyd4 - 龙的博客" title="hello,Linux！ - wahyd4 - 龙的博客"></p>
+<p>照片描述：Ubuntu很好的一个功能是可以显示所在地方实时天气很风速，当然南充还没这么高级，成都可以！</p>
+<p><img src="http://img.bimg.126.net/photo/uJs-yEi1kDZUmHat38qS-Q==/5671720780721238115.jpg" alt="hello,Linux！ - wahyd4 - 龙的博客" title="hello,Linux！ - wahyd4 - 龙的博客"></p>
+<p>照片描述：linux 下的QQ，功能比较少（貌似泄露隐私了。。管他的无所谓了）</p>
+<p><img src="http://img.bimg.126.net/photo/y-bY5lTGWAsgCHAO3cTm8Q==/5671720780721238116.jpg" alt="hello,Linux！ - wahyd4 - 龙的博客" title="hello,Linux！ - wahyd4 - 龙的博客"></p>
+<p>照片描述：Ubuntu下的chrome</p>
+<p><img src="http://img.bimg.126.net/photo/aZ3C4wAM_zhYrfavxqMVag==/5671720780721238117.jpg" alt="hello,Linux！ - wahyd4 - 龙的博客" title="hello,Linux！ - wahyd4 - 龙的博客"></p>
+<p>照片描述：ubuntu的桌面</p>
+<p>           关于MAC OSX，的界面，我现在还没装好，等我装好之后我会贴上来的。</p>
+<p>          我越来越觉得我是夜猫子了，到了晚上11点以后才会静下心来做点事，学习学习！（恼火……..），现在都1点过了，该去睡觉了。</p>
+<p>          这个暑假，努力吧，希望开学之后，给大家展示一个不一样的赵峻伟！</p>
+<p>         相信我，我会的。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/07/17/%E5%85%B3%E4%BA%8Ejava%E6%8B%9B%E8%81%98%E3%80%81%E5%B7%A5%E8%B5%84%E7%9A%84/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/07/17/%E5%85%B3%E4%BA%8Ejava%E6%8B%9B%E8%81%98%E3%80%81%E5%B7%A5%E8%B5%84%E7%9A%84/" class="post-title-link" itemprop="url">关于java招聘、工资的</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-07-17 00:32:00" itemprop="dateCreated datePublished" datetime="2010-07-17T00:32:00+10:00">2010-07-17</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>今天晚上没什么事，就去javaeye看了看关于招聘的。感觉心里面还是明白了一些吧！         首先本科生和那些培训机构出来的，我觉得很大区别就在于，我们的重点还应该多一个算法的掌握掌握（如果我们希望在毕业的时候有一个好工作的话，我看很多好公司招聘，都会考到算法。有点后悔没有在ACM方面看学习点东西了，一转眼大一就过去了），否则你就也许真的只是代码工了。其实搞IT的代码工也“不错”了，才出来也有2000+的工资。我们比培训机构出来的缺的就是实际的写代码能力。</p>
+<p>         看了javaeye上面的前辈发的帖子吧，总结出一些规律关于薪酬的。（大概就是成都的水平吧，北京上海这些会高一些）3000以下那些公司一般就只能招到应届本科毕业生，还想要找到有一两年工作经历的？HR做梦去吧。一般有两年经历的工资都会在5000左右。一般5年工作经历的就7000~10000++（论坛上有人说如果一个人在IT公司混了3,4年依然还只是一个编写代码的，那他的以后的职业生涯也不会好到哪里去）。看了上面的前辈的发言，其实这工资的地域差异的确挺大的，就成都和上海比，那几乎不再一个层次，当然房价也不在一个层次！</p>
+<p>          下面是在javaeye，截取的一些帖子（绝对没有修改）：</p>
+<p>            &lt;&lt;&lt;&lt;&lt;拿到了招商银行开发中心（深圳融博）的口头offer </p>
+<p>           今天HR 打来电话，谈了待遇，他们开的年薪是12.7 万。（福利+奖金+工资）</p>
+<p>           我答应了。现在有点后悔，感觉低了。他们给应届的本科也有10万。</p>
+<p>           我06年毕业，4年工作经验，2年银行开发经验。打算明天再打电话谈谈。</p>
+<p>            各位给点意见。&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>          &lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;     不错了。我们公司的母公司给应届生开年薪12W，而我在这个子公司2年多也没过8k。人比人不平衡，知足吧&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>    &lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;去年应试搜狐畅游，应届生6k&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>    &lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;我怎么发现 南京毕业都是 2500-3000呢 (实习除外)&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>,    ,&#x3D;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;南京都是外包，刚毕业1200-1500.悲剧~&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>《《《《《《《《《《《《《《《《《《《《小弟应届 马上大四了  去找实习单位 重庆的 给1500rmb&#x2F;月  </p>
+<p>而且可能需要经常出差？ 这个价格白菜了么？&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>我晕，实习这个价格还嫌少啊？？？我实习的时候才1000&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;.&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;各位Javaeye的大大们，这是我第一次在坛中发帖，因为最近特纠结。 </p>
+<p>我在北京工作，从事J2EE开发，</p>
+<p>现在的情况是月薪6.5k*13+项目奖金（300-2000不等，按在公司呆的时间发放）</p>
+<p>+日本出差一天400元补贴（这个根据项目情况来的，一般一年出去3个月是正常的）。</p>
+<p>但是这样的日子，这样的工作在房价嗷嗷的北京干下去，觉得前途渺茫。</p>
+<p>北漂的各位IT大大们不知道对将来做如何打算的？继续留在北京还是如果家乡有相同机会</p>
+<p>就会选择回到离家近一点的城市工作，房子的压力能小些。</p>
+<p>年后的3月在网上试着对南京的几个公司投了简历，无心插柳柳成荫吧，很快得到回应，</p>
+<p>并且那边可能体恤到我在北京的情况，就全程电话面试，</p>
+<p>最终有两家公司有意愿招我。</p>
+<p>一家薪资是6.3K*13+季度奖（具体怎么发，还没问清楚）+日本出差一天300元补助，出差比较多，有时候甚至需要常驻。</p>
+<p>另一家是薪资是7K*13，一切医保，公积金等都是按最高标准发放，每年春秋两次旅游。</p>
+<p>美国企业，工作轻松和弹性，周一-周四下午5点下班，周五4点半下班。工作语言是英语和日语，和印度班加罗尔以及日本东京协力工作。</p>
+<p>小弟我老家是江苏的，离南京比较近些，周末可以回家的那种，我这个人不知道这么的，</p>
+<p>还是有点怀旧和念家的，遇到以上情况，各位久经考验的大大们该如何选择？</p>
+<p>继续留京还是回到离家很近的南京？</p>
+<p>离开北京意味着离开已经慢慢习惯的北京生活圈子，</p>
+<p>比如周末约上三五好友去北大西门美食城大快朵颐，逛中关村图书大厦，还有一起合租的房子。。。。</p>
+<p>到了南京，租房，融入南京生活圈子，对我都有隐隐的担忧。。</p>
+<p>苍天啊大地啊，可怜可怜这痛苦纠结的孩子吧，</p>
+<p>PS：工作经验有2年多了，，， &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;某些公司，不管你工作多少年，做过什么项目，只要是 写代码的，工资一律 4-6K…</p>
+<p>归根到底就是公司对写代码的定位，技术型的公司自然很看重写代码的</p>
+<p>非技术型的公司注重绩效，注重商务跟策划以及服务体系的公司就不用说了，程序员没地位可言&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;  经过2次技术面试，然后又跟人事谈工资，我说2年经验，他说07年毕业到现在实际不到两年，没想这么大个公司这么抠门，算得这么细，这样不到2年才给3.5K，我说我的底线是4K，他就说跟领导争取一下，然后再通知。这样是不是就没戏了？哎，真是贱卖了，之前4.5k的公司都没去，当工作找烦了，这么低的价都想去了。。。</p>
+<p>底薪写在简历上</p>
+<p>下回人事再压工资</p>
+<p>就直说:</p>
+<p>没诚意的话不要找我过来面试.</p>
+<p>我自己知道我的水平是怎么样的.</p>
+<p>PS:人事是不知道你的水平怎么样的.</p>
+<p>习惯性砍价+观察你的反应</p>
+<p>好歹你的简历有人叫你面,就不要怕</p>
+<p>PS2:500块…你还在意啊….现在最少被砍这个数&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p><strong>面试题目：</strong></p>
+<p><strong><a target="_blank" rel="noopener" href="http://www.javaeye.com/topic/645112">传说中的世界500强面试题-数学能力</a></strong></p>
+<p>一、数学能力（2）</p>
+<p><strong>9.伊沙贝拉时装精品屋</strong></p>
+<p>  纽约伊沙贝拉时装精品屋，新近从意大利购进了一件女式冬装。这衣服的购入价格再加二成，是该店标出的销售价。</p>
+<p>  出于半个月内未卖出去，女老板又将这个定价减去了一成，很快被一位漂亮小姐买走了。女老板获利400元。</p>
+<p>  请问，这件高档女式冬装购入价是多少？</p>
+<p><strong>10.称量罐头</strong></p>
+<p>  为罐头工厂工作的送货员A，给一家食品公司送了10箱菠萝罐头。每个罐头重量是800克，每箱装20个。</p>
+<p>  正当他送完了货，要回工厂的时候，接到了从工厂打来的电话，说这10箱中有一箱由于机器出了问题而混进了次品，每个罐头缺50克的分量，要送货员把这箱罐头送回工厂以便更换。但是，怎样从中找出到底哪一箱是次品呢？最需要的当然是秤，可是手边又没有。</p>
+<p>  正在这时，他忽然发现不远的路旁有一台自动称量体重的机器，也就是投进去1元硬币就可以称量一次重量。他的口袋里刚好就有一个1元硬币。当然也就只能量一次。那么他应该怎么充分利用这只有一次的机会，来找到那一箱不符合规格的产品呢？</p>
+<p><strong>11.按劳取酬</strong></p>
+<p>  有一个农场主，雇用了两个临时工帮忙种小麦。其中一个叫做汤姆，是一个耕地能手，但是他不会播种；而另一个叫做尼克，他并不擅长于耕地，但是， 他却是播种的好手。这个农场主决定要种十公顷小麦，让他们各自包一半，于是，汤姆从东头开始耕地，而尼克从西头开始耕地。耕一亩地汤姆只要用二十分钟，而 尼克却需要四十分钟，但是尼克播种的速度比汤姆要快三倍。</p>
+<p>  他们播种完工后，农场主按照他们的工作量给予他俩一共一百元的工钱。请问：他们应该怎么样分这份工钱才最合理？</p>
+<p><strong>12.四兄弟的年龄</strong></p>
+<p>  一家有4个兄弟，他们4个的年龄乘起来的积为14。那么，他们各自的年龄是多大?当然年龄应该是整数。</p>
+<p><strong>13.爱的程度</strong></p>
+<p>  在一所乡村学校中，一个刚刚毕业的男数学老师S很幸运地同时得到了两个女教师A、B的青睐。S满脑袋数字，在无法从两者之中选择的情况下，他只好对这两位女教师说，“希望你们用数字或者数学公式，来表示你们对我的爱的程度。”</p>
+<p>  A说，“与B比起来，我是一百倍地爱你。”</p>
+<p>  B说，“A对你的感情当然没有我对你的感情深。与A相比，我是一千倍地爱你。”</p>
+<p>  听了她们深情的话语，不知为什么数学老师S反而神情沮丧地说，“这不就等于说，你们两个都是完全不爱我吗？”</p>
+<p>  这究竟是怎么回事？</p>
+<p><strong>14.爬楼梯</strong></p>
+<p>  一位先生要到10层楼的第8层去办事，不巧正赶上停电，电梯无法使用，他只能够步行上楼。如果他从第1层爬到第4层需要用48秒，那么请问，以同样的速度走到第8层需要多少秒？</p>
+<p><strong>15.空姐分配物品</strong></p>
+<p>  在一架飞机上，中间是一条过道，两边是座位，每一排为三人。两位空姐A和B每人负责一边，对每位旅客分配旅行物品。</p>
+<p>  开始的时候，A给右边的旅客发放了6份，此时，B过来对她说，左边应该由A负责。于是A重新到左边开始发放，B接着给右边剩下的旅客发放物品，之后，又帮A发了15份，最后两人同时结束工作。</p>
+<p>  请问：A和B谁发的多？多发了多少份？</p>
+<p>迅雷面试题：</p>
+<p>迅雷面试回来，用了整整一下午（不知道怎么说了，其中等待时间都快2小时了），自己感觉笔试和上机还可以，但技术面谈这一关答得不太好，现在再次感觉互联网公司与一般软件公司的区别了，其中一点就是互联网应用在性能上要求很高，谈了一个小时大部分题目感觉都在谈论性能问题，自己在方面一直是弱项，汗啊：（ </p>
+<p>仔细回忆了一下整个面试过程的题目，记录下来，希望大家多多给点意见讨论下啊</p>
+<p>一、笔试题：</p>
+<p>A)JAVA基础多项选择题，比较简单，略</p>
+<p>B)问答：</p>
+<p>1）ajax原理、如何实现刷新数据及优点？</p>
+<p>2）门面模式的解释、适用场合？</p>
+<p>3）写6个linux常用命令？</p>
+<p>4）SQL语句题，较简单</p>
+<p>C)编程：</p>
+<p>1）有三个线程ID分别是A、B、C,请有多线编程实现，在屏幕上循环打印10次ABCABC…</p>
+<p>2）假如有字符串“6sabcsssfsfs33” ，用最有快速的方法去掉字符“ab3”，不能用java内置字符串方法（indeOf,substring,replaceAll等）？</p>
+<p>二、上机题：</p>
+<p>Java上机实现统计某一目录下每个文件中出现的字母个数、数字个数、空格个数及行数？</p>
+<p>三、面试题：</p>
+<p>1、说说JVM原理？内存泄露与溢出区别，何时产生内存泄露？</p>
+<p>2、用java怎么实现有每天有1亿条记录的DB存储？mysql上亿记录数据量的数据库如何设计？</p>
+<p>3、mysql支持事务吗？DB存储引擎有哪些？</p>
+<p>4、mvc原理，mvc模式的优缺点,如果让你设计你会怎么改造MVC？</p>
+<p>5、hibernate支持集群吗？如何实现集群？</p>
+<p>6、tomcat 最多支持并发多少用户？</p>
+<p>7、map原理，它是如何快速查找key的？map与set区别？</p>
+<p>8、描术算法，如何有效合并两个文件：一个是1亿条的用户基本信息，另一个是用户每天看电影连续剧等的记录，5000万条。内存只有1G？？？</p>
+<p>9、在1亿条用户记录里，如何快速查询统计出看了5个电影以上的用户？</p>
+<p>10、Spring如何实现IOC与AOP的，说出实现原理？</p>
+<p>期待大家的探讨，共同提高，多谢》》》》》》》》》》》》》》》》》》》》》》。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/06/30/%E5%98%BF%E5%98%BF/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/06/30/%E5%98%BF%E5%98%BF/" class="post-title-link" itemprop="url">嘿嘿</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-06-30 01:37:00" itemprop="dateCreated datePublished" datetime="2010-06-30T01:37:00+10:00">2010-06-30</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>今天晚上葡萄牙和西班牙的比赛我就不看了，也太晚了！早上还要去图书馆，这两天辛苦点，考出来才见得人啊！考好了，啥都好说，考瞥了，就没戏！但是我还是相信西班牙会赢，虽然我很喜欢C罗！实力在那！</p>
+<p>人在囧途里面男主角的老婆太完美啦，又漂亮，又贤惠，又懂理～我也想啊！</p>
+<p>睡觉！</p>
+<p>哈哈～</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/06/27/%E6%88%91%E7%9A%84%E6%9A%91%E5%81%87%E2%80%A6/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/06/27/%E6%88%91%E7%9A%84%E6%9A%91%E5%81%87%E2%80%A6/" class="post-title-link" itemprop="url">我的暑假…</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-06-27 01:24:00" itemprop="dateCreated datePublished" datetime="2010-06-27T01:24:00+10:00">2010-06-27</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>往往是想得很好，做得很少，不信你看嘛…</p>
+<p>我想去打工卖笔记本电脑，用挣的钱至少买一个好东西！我想开发一个英语学习系统，集多种功能于一体，感觉还比较有市场前景！我想看到某某！我想多长点“鸡肉”，（这是我想的）</p>
+<p>至于实际做的当然就以后更新老！暑假应该是回南充，还是南充熟悉啊，到处都有脚板印儿～</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/06/18/%E4%BB%8A%E5%A4%A9%EF%BC%9F%E9%94%99%E4%BA%86%EF%BC%8C%E5%BA%94%E8%AF%A5%E6%98%AF%E6%98%A8%E5%A4%A9%EF%BC%81/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/06/18/%E4%BB%8A%E5%A4%A9%EF%BC%9F%E9%94%99%E4%BA%86%EF%BC%8C%E5%BA%94%E8%AF%A5%E6%98%AF%E6%98%A8%E5%A4%A9%EF%BC%81/" class="post-title-link" itemprop="url">今天？错了，应该是昨天！</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-06-18 00:47:00" itemprop="dateCreated datePublished" datetime="2010-06-18T00:47:00+10:00">2010-06-18</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:07" itemprop="dateModified" datetime="2026-08-04T09:42:07+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>我就说嘛，老天对我还是很仁慈的，不会一直让我杯具的，所以我今天（也就是现在的昨天，还是昨天！之纠结，这个时候写日志往往就遇到这些问题。）还是就洗具了。哈哈！从地狱到天堂。—–吃到了粽子，看到了阿根廷赢球！<img src="http://img.bimg.126.net/photo/IiIdkW_PUHu1CTX8Q0GofA==/5671720780721238118.jpg" alt="今天？错了，应该是昨天！ - wahyd4 - 龙的博客" title="今天？错了，应该是昨天！ - wahyd4 - 龙的博客">伊瓜因还是相当有霸气</p>
+<p><img src="http://img.bimg.126.net/photo/V4_icJsvKCvmj5zyiO3VRQ==/5671720780721238119.jpg" alt="今天？错了，应该是昨天！ - wahyd4 - 龙的博客" title="今天？错了，应该是昨天！ - wahyd4 - 龙的博客">梅帅也有小腹？？</p>
+<p>         19点半的阿根廷与棒子的比赛。赛前就相当期待，一方是我特别非常喜欢的阿根廷队，一方是我非常的讨厌的高丽棒子队。不得不说对我是相当的有吸引力！比赛令人相当满意吧，出乎意料的不说伊瓜因可以进球，而是伊瓜因上演的帽子洗发，而我的绝对偶像—-梅帅，至今还没有进球，但表现绝对没话说！主要是遭到对方多名队员的严密防守。这场比赛如此精彩，还得益于马拉多拉在关键时刻换上他的女婿–阿圭罗！他与梅西之间精彩而默契的配合，在他上场的第一分钟就让阿根廷扩大比分了。牛！其实我也希望什么时候比利亚可以上场踢踢。老实说有点悲剧这样一个大碗，缺在阿根廷没有上场机会。杯具得很！</p>
+<p>        其实，这场比赛，虽然阿根廷控球率高出很多，而且感觉进攻占有很大优势，但棒子们也不乏几次很有威胁的进攻。但终究是棒子，天不助棒子！！所以他们只能靠检阿根廷后卫失误拿下一分！棒子应该在亚洲可以算是最强的球队了！</p>
+<p>        还有就是想发点牢骚。对于Z某人，你做事可不可以不要那么幼稚也！而且真的相当见色忘友！应该是见女忘友，你啥子时候把你答应他人的事做到也！不要一位言而无信！虽然你比我小，就是看不惯你。<img src="http://img.bimg.126.net/photo/nshI8Tyt4uoJ-HUATiEhyA==/1693071984915100010.gif" alt="今天？错了，应该是昨天！ - wahyd4 - 龙的博客" title="今天？错了，应该是昨天！ - wahyd4 - 龙的博客">还好，今天心情好，不计较这些。。哈哈哈哈哈！！</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+  <nav class="pagination">
+    <a class="extend prev" rel="prev" title="上一页" aria-label="上一页" href="/blog-preview/page/23/"><i class="fa fa-angle-left"></i></a><a class="page-number" href="/blog-preview/">1</a><span class="space">&hellip;</span><a class="page-number" href="/blog-preview/page/23/">23</a><span class="page-number current">24</span><a class="page-number" href="/blog-preview/page/25/">25</a><span class="space">&hellip;</span><a class="page-number" href="/blog-preview/page/32/">32</a><a class="extend next" rel="next" title="下一页" aria-label="下一页" href="/blog-preview/page/25/"><i class="fa fa-angle-right"></i></a>
+  </nav>
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 2012 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Junv</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+  <a role="button" class="book-mark-link book-mark-link-fixed"></a>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script>
+/* 字号调节 A- / A / A+（阅读体验） */
+(function () {
+  'use strict';
+  function initFontSize() {
+    var postBody = document.querySelector('.post-body');
+    if (!postBody || document.getElementById('font-size-control')) return;
+    var bar = document.createElement('div');
+    bar.id = 'font-size-control';
+    bar.className = 'font-size-control';
+    var labels = [['A-', -1], ['A', 0], ['A+', 1]];
+    var current = 1.0;
+    labels.forEach(function (item) {
+      var btn = document.createElement('button');
+      btn.textContent = item[0];
+      btn.title = item[0] === 'A-' ? '减小字号' : item[0] === 'A+' ? '增大字号' : '恢复默认';
+      btn.addEventListener('click', function () {
+        if (item[1] === 0) current = 1.0;
+        else current = Math.min(1.4, Math.max(0.8, current + item[1] * 0.1));
+        postBody.style.fontSize = current + 'em';
+      });
+      bar.appendChild(btn);
+    });
+    document.body.appendChild(bar);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFontSize);
+  } else {
+    initFontSize();
+  }
+})();
+</script>
+
+</body>
+</html>

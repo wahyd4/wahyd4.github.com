@@ -5,8 +5,8 @@
 # Scheme
 scheme: Muse
 
-# Dark Mode (optimization: enable, auto-follows system)
-darkmode: true
+# Dark Mode (先保持亮色稳定；暗色由 head.njk 的 @media prefers-color-scheme 支持)
+darkmode: false
 
 # Menu
 menu:
@@ -59,17 +59,9 @@ codeblock:
   fold:
     enable: false
 
-# Motion
+# Motion (关闭——文章内容立即可见，不依赖 JS 动画，避免内容不可见问题)
 motion:
-  enable: true
-  async: false
-  transition:
-    menu_item: fadeInDown
-    post_block: fadeIn
-    post_header: fadeInDown
-    post_body: fadeInDown
-    coll_header: fadeInLeft
-    sidebar: fadeInUp
+  enable: false
 
 # Bookmark
 bookmark:
@@ -106,10 +98,10 @@ tags: true
 post_navigation:
   home: false
 
-# Custom style injection
+# Custom style injection (NexT 8.25: head/bodyEnd 模板注入)
 custom_file_path:
-  style: source/_data/styles.styl
-  script: source/_data/scripts.js
+  head: source/_data/head.njk
+  bodyEnd: source/_data/body-end.njk
 
 # Footer
 footer:

@@ -1,0 +1,5 @@
+# Preview build config — deploy to demo.junv.cc/blog-preview/ (sub-path)
+# Usage: npx hexo generate --config _config.yml,_config.preview.yml
+url: https://demo.junv.cc
+root: /blog-preview/
+public_dir: public-preview

@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 6.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog-preview/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog-preview/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/blog-preview/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/blog-preview/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/blog-preview/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"demo.junv.cc","root":"/blog-preview/","images":"/blog-preview/images","scheme":"Muse","darkmode":false,"version":"8.28.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"b2t":true,"scrollpercent":true},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/blog-preview/search.xml","localsearch":{"enable":true,"top_n_per_article":5,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/blog-preview/js/config.js" defer></script>
+
+    <meta name="description" content="U（省去真名）是我进公司以来的第一个交付项目，与他相遇也应该用巧来形容，因为原本我们应该去另外一个项目的。当听到我马上要做的项目是五马时，还是很高兴，毕竟我马上就可以上我的第一个项目了。不过心里面也有些疑惑，因为这个项目基本上是处理偏向前端的项目，去调用后台提供的服务，我们本身不提供任何数据的持久化操作或者对外提供服务。不过的确这个项目相比与公司内部的其他项目真的算小的了。我们团队总共4个人，外加">
+<meta property="og:type" content="article">
+<meta property="og:title" content="记&#39;U&#39;项目">
+<meta property="og:url" content="https://demo.junv.cc/2013/05/17/uama/">
+<meta property="og:site_name" content="大染志">
+<meta property="og:description" content="U（省去真名）是我进公司以来的第一个交付项目，与他相遇也应该用巧来形容，因为原本我们应该去另外一个项目的。当听到我马上要做的项目是五马时，还是很高兴，毕竟我马上就可以上我的第一个项目了。不过心里面也有些疑惑，因为这个项目基本上是处理偏向前端的项目，去调用后台提供的服务，我们本身不提供任何数据的持久化操作或者对外提供服务。不过的确这个项目相比与公司内部的其他项目真的算小的了。我们团队总共4个人，外加">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2013-05-16T21:18:00.000Z">
+<meta property="article:modified_time" content="2026-08-03T23:42:08.964Z">
+<meta property="article:author" content="Junv">
+<meta property="article:tag" content="junv, wahyd4, blog, toozhao, 大染志">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://demo.junv.cc/2013/05/17/uama/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://demo.junv.cc/2013/05/17/uama/","path":"2013/05/17/uama/","title":"记'U'项目"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>记'U'项目 | 大染志</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
+<script src="/blog-preview/js/utils.js" defer></script><script src="/blog-preview/js/sidebar.js" defer></script><script src="/blog-preview/js/next-boot.js" defer></script><script src="/blog-preview/js/bookmark.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/blog-preview/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<style>
+/* =========================================================
+   Toozhao blog custom styles (injected via head.njk)
+   阅读体验优化 — 微信读书风格
+   ========================================================= */
+html { scroll-behavior: smooth; }
+
+/* 主内容阅读宽度 */
+.post-block, .posts-expand .post-block {
+  max-width: 760px;
+}
+
+.post-title {
+  font-size: 1.7em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.post-meta { color: #999; font-size: 0.9em; }
+
+.post-body {
+  font-size: 1.05em;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+  color: #333;
+}
+.post-body p {
+  margin: 1.1em 0;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+.post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 {
+  line-height: 1.4;
+  margin-top: 1.6em;
+  margin-bottom: 0.8em;
+  font-weight: 600;
+  color: #222;
+}
+.post-body h2::before, .post-body h3::before, .post-body h4::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 0.9em;
+  background: #4a90d9;
+  border-radius: 2px;
+  margin-right: 10px;
+  vertical-align: -0.08em;
+}
+.post-body img {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  margin: 0.6em auto;
+  display: block;
+  max-width: 100%;
+}
+.post-body blockquote {
+  border-left: 4px solid #4a90d9;
+  background: rgba(74, 144, 217, 0.06);
+  margin: 1.4em 0;
+  padding: 0.8em 1.2em;
+  border-radius: 0 8px 8px 0;
+  color: #555;
+}
+.post-body blockquote p { margin: 0.4em 0; }
+.post-body a {
+  color: #2d6cdf;
+  border-bottom: 1px solid rgba(45, 108, 223, 0.3);
+  transition: color 0.2s, border-color 0.2s;
+}
+.post-body a:hover { color: #1a4fae; border-bottom-color: #1a4fae; }
+.post-body code {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.9em;
+  color: #c7254e;
+}
+.post-body table {
+  border-collapse: collapse;
+  margin: 1.2em auto;
+  font-size: 0.95em;
+}
+.post-body table th, .post-body table td {
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+}
+.post-body table th { background: #f5f7fa; font-weight: 600; }
+.post-body table tr:nth-child(even) { background: #fafbfc; }
+.post-body ul, .post-body ol { padding-left: 1.6em; margin: 0.8em 0; }
+.post-body ul li, .post-body ol li { margin: 0.35em 0; }
+.post-body hr {
+  border: none;
+  border-top: 1px dashed #ccc;
+  margin: 2em auto;
+  width: 60%;
+}
+
+/* 暗色模式（跟随系统，不依赖 NexT darkmode class） */
+@media (prefers-color-scheme: dark) {
+  body { background: #1b1f24; color: #c8cdd3; }
+  .post-body { color: #c8cdd3; }
+  .post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 { color: #e8eaed; }
+  .post-body blockquote { background: rgba(74, 144, 217, 0.1); color: #9aa5b1; }
+  .post-body code { background: rgba(255, 255, 255, 0.1); color: #e88388; }
+  .post-body table th, .post-body table td { border-color: #3a3f45; }
+  .post-body table th { background: #2d3238; }
+  .post-body table tr:nth-child(even) { background: #262a2f; }
+  .post-meta { color: #777; }
+}
+
+::selection { background: rgba(74, 144, 217, 0.25); }
+
+/* 字体调节按钮 */
+.font-size-control {
+  position: fixed;
+  right: 18px;
+  bottom: 90px;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  user-select: none;
+}
+.font-size-control button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 3px 8px;
+  opacity: 0.85;
+}
+.font-size-control button:hover { opacity: 1; }
+</style>
+
+  <noscript>
+    <link rel="stylesheet" href="/blog-preview/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/blog-preview/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">大染志</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">Junv's blog</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/blog-preview/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/blog-preview/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/blog-preview/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/blog-preview/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-about"><a href="/blog-preview/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Junv"
+      src="/blog-preview/images/avatar.gif">
+  <p class="site-author-name" itemprop="name">Junv</p>
+  <div class="site-description" itemprop="description">分享编程、运维、生活与思考</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/blog-preview/archives/">
+          <span class="site-state-item-count">311</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/blog-preview/tags/">
+        <span class="site-state-item-count">251</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/wahyd4" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wahyd4" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2013/05/17/uama/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="记&#39;U&#39;项目 | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          记'U'项目
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2013-05-17 07:18:00" itemprop="dateCreated datePublished" datetime="2013-05-17T07:18:00+10:00">2013-05-17</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>U（省去真名）是我进公司以来的第一个交付项目，与他相遇也应该用巧来形容，因为原本我们应该去另外一个项目的。当听到我马上要做的项目是五马时，还是很高兴，毕竟我马上就可以上我的第一个项目了。不过心里面也有些疑惑，因为这个项目基本上是处理偏向前端的项目，去调用后台提供的服务，我们本身不提供任何数据的持久化操作或者对外提供服务。不过的确这个项目相比与公司内部的其他项目真的算小的了。我们团队总共4个人，外加澳洲share的两位同事吧。时间也只有3个月左右。不过由于这个项目是从0开始做，而且是大牛@Jeff带着我开发，我学到了很多东西，不仅仅是编程，更是如何去进行敏捷项目的开发，如何推动敏捷项目的正常的进行，如何在团队之中发挥作用。<br>我们的团队成员：大熊、弘、梦秋、以及在项目shadow过一段时间的青。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="http://gigix.thoughtworkers.org/">大熊</a>，技术大牛，不仅仅教会我们了如何写好代码，他在很多时候，还把一些事情放给我让我去track、去push，并告诉我怎么样去和澳洲的同事、同事沟通、合作才能把这些事做好。在他的丰富的经验的熏陶和潜移默化之下，我感受和体会颇多。</li>
+<li>弘，我们项目的QA兼职BA，看吧，从这点就可以看出我们项目的之小了吧。不过这也辛苦了孙弘了，感觉在我们团队里面又当爹又当妈的。感谢孙弘教我怎么样写测试用例才是最好的。</li>
+<li>梦秋，从我们的Drupal Team过来的孩纸，比我早一年的公司，我们项目的大部分前端的架子都是她搭起来的，在她身上我也学到了很多前端方面的知识，我想我再也不会胡乱的写css selector了。梦秋童鞋有一股很较真的劲。</li>
+<li>青，在项目中途进来的孩纸，谢谢你免费帮我们项目做了这么多Story，也恭喜你马上就Billable了。</li>
+</ul>
+<p>在项目中要求的几点，从项目开始到现在，我觉得是很有感触的：</p>
+<ul>
+<li>代码测试覆盖率100%。的确，如果我们是真正严格按照测试驱动开发，先写测试代码，再实现，基本上是不会遇到测试覆盖率不过的（基本上&gt;&#x3D;90%）。你也许会说，如果遇到某些方法不能测试怎么办，在项目中我遇到过两三次觉得代码不能测试的情况。但是由于我们的测试覆盖率要求100%，所以我不得不去寻找测试代码的方法，所以即使经过多次尝试最后发现代码的确不太好测试，那么我对那段代码也是相当熟悉了，也基本上保证了代码的正确性。当然最后面对那个我认为不能测试的方法，我写了一个很屎的代码去通过覆盖率要求。但绝大多数最初我认为不能测试的代码，最终都表明是可以测试的。比如Spring中的 HandlerInterceptorAdaptor。</li>
+<li>大熊的三层设计：如何测试系统的外部服务，同时还要保证外部服务挂掉的时候，不影响我们正常的开发。用Integration Test保证外部服务的真实、正常、可用性，用本地的缓存的真实的服务器相应数据来进行一般的本地代码的测试。用Mockito来进行controller级别的测试。为了保证我们本地的应用可以正常跑起来运行，我们还用了校长<a target="_blank" rel="noopener" href="http://dreamhead.blogbus.com/">@dreamhead</a>开发的<a target="_blank" rel="noopener" href="https://github.com/dreamhead/moco">Moco</a>,保证我们本地的应用可以正常运行和测试的。更详细的文档可以看大熊写的两篇文档<a target="_blank" rel="noopener" href="http://gigix.thoughtworkers.org/2013/3/6/javaee-best-practices">《都是为了半夜能提交》1,2</a>。我也希望后面可以另外写博客用自己的话讲述我们在项目中怎么做这些测试的。</li>
+</ul>
+<p>在这个项目中，当大熊不在的两周，我们剩下的人需要负责更多的事，以前可能很多问题需要找大熊才能解决的，现在也许就需要我自己来处理了。不过所幸的是，经过和澳洲的同事打电话，聊天，两天下班以后加了点小班，问题都被一一搞定。这两周也是我最独立、主动的两周。承担了应该承担的Responsibility。<br>在这个项目期间，我看了《Rework》和《程序员职业素养》这两本书，也对程序员的身份有了更多的认识。让我明白，一个程序员需要对自己写的代码负责，而不是写一坨自己都不认识的屎。<br>当前天得知自己马上就要离开小组时，刹那间突然很舍不得，舍不得这个团队，舍不得自己写的那些代码。不过，从一个项目到另一个项目是很正常的，项目总有自己的生命周期，把他当作是一个学期的大学课程就好了。这学期快结束了，下学期也不远了。<br>下周星期一就到新项目了。加油！恨自己，写得那么烂的文字。</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>Junv
+  </li>
+  <li class="post-copyright-link">
+      <strong>本文链接：</strong>
+      <a href="https://demo.junv.cc/2013/05/17/uama/" title="记&#39;U&#39;项目">https://demo.junv.cc/2013/05/17/uama/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+  </li>
+</ul>
+</div>
+
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/blog-preview/2013/03/14/some-thougts-after-reading-big-data/" rel="prev" title="《大数据》读后感">
+                  <i class="fa fa-angle-left"></i> 《大数据》读后感
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/blog-preview/2013/06/13/moco/" rel="next" title="Moco使用心得分享">
+                  Moco使用心得分享 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 2012 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Junv</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+  <a role="button" class="book-mark-link book-mark-link-fixed"></a>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script>
+/* 字号调节 A- / A / A+（阅读体验） */
+(function () {
+  'use strict';
+  function initFontSize() {
+    var postBody = document.querySelector('.post-body');
+    if (!postBody || document.getElementById('font-size-control')) return;
+    var bar = document.createElement('div');
+    bar.id = 'font-size-control';
+    bar.className = 'font-size-control';
+    var labels = [['A-', -1], ['A', 0], ['A+', 1]];
+    var current = 1.0;
+    labels.forEach(function (item) {
+      var btn = document.createElement('button');
+      btn.textContent = item[0];
+      btn.title = item[0] === 'A-' ? '减小字号' : item[0] === 'A+' ? '增大字号' : '恢复默认';
+      btn.addEventListener('click', function () {
+        if (item[1] === 0) current = 1.0;
+        else current = Math.min(1.4, Math.max(0.8, current + item[1] * 0.1));
+        postBody.style.fontSize = current + 'em';
+      });
+      bar.appendChild(btn);
+    });
+    document.body.appendChild(bar);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFontSize);
+  } else {
+    initFontSize();
+  }
+})();
+</script>
+
+</body>
+</html>

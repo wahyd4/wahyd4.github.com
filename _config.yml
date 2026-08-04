@@ -7,7 +7,7 @@ subtitle: Junv's blog
 description: 分享编程、运维、生活与思考
 keywords: junv, wahyd4, blog, toozhao, 大染志
 author: Junv
-language: zh-Hans
+language: zh-CN
 timezone: Australia/Melbourne
 
 # URL
@@ -83,6 +83,12 @@ exclude:
 
 # Extensions
 theme: next
+
+# Search (local search via hexo-generator-searchdb)
+search:
+  path: search.xml
+  field: post
+  content: true
 
 # Deployment
 deploy:

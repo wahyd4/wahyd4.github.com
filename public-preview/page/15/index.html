@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 6.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog-preview/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog-preview/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/blog-preview/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/blog-preview/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/blog-preview/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"demo.junv.cc","root":"/blog-preview/","images":"/blog-preview/images","scheme":"Muse","darkmode":false,"version":"8.28.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"b2t":true,"scrollpercent":true},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/blog-preview/search.xml","localsearch":{"enable":true,"top_n_per_article":5,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/blog-preview/js/config.js" defer></script>
+
+    <meta name="description" content="分享编程、运维、生活与思考">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大染志">
+<meta property="og:url" content="https://demo.junv.cc/page/15/">
+<meta property="og:site_name" content="大染志">
+<meta property="og:description" content="分享编程、运维、生活与思考">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:author" content="Junv">
+<meta property="article:tag" content="junv, wahyd4, blog, toozhao, 大染志">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://demo.junv.cc/page/15/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":true,"isPost":false,"lang":"zh-CN","comments":"","permalink":"","path":"page/15/index.html","title":""}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>大染志</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
+<script src="/blog-preview/js/utils.js" defer></script><script src="/blog-preview/js/sidebar.js" defer></script><script src="/blog-preview/js/next-boot.js" defer></script><script src="/blog-preview/js/bookmark.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/blog-preview/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<style>
+/* =========================================================
+   Toozhao blog custom styles (injected via head.njk)
+   阅读体验优化 — 微信读书风格
+   ========================================================= */
+html { scroll-behavior: smooth; }
+
+/* 主内容阅读宽度 */
+.post-block, .posts-expand .post-block {
+  max-width: 760px;
+}
+
+.post-title {
+  font-size: 1.7em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.post-meta { color: #999; font-size: 0.9em; }
+
+.post-body {
+  font-size: 1.05em;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+  color: #333;
+}
+.post-body p {
+  margin: 1.1em 0;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+.post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 {
+  line-height: 1.4;
+  margin-top: 1.6em;
+  margin-bottom: 0.8em;
+  font-weight: 600;
+  color: #222;
+}
+.post-body h2::before, .post-body h3::before, .post-body h4::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 0.9em;
+  background: #4a90d9;
+  border-radius: 2px;
+  margin-right: 10px;
+  vertical-align: -0.08em;
+}
+.post-body img {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  margin: 0.6em auto;
+  display: block;
+  max-width: 100%;
+}
+.post-body blockquote {
+  border-left: 4px solid #4a90d9;
+  background: rgba(74, 144, 217, 0.06);
+  margin: 1.4em 0;
+  padding: 0.8em 1.2em;
+  border-radius: 0 8px 8px 0;
+  color: #555;
+}
+.post-body blockquote p { margin: 0.4em 0; }
+.post-body a {
+  color: #2d6cdf;
+  border-bottom: 1px solid rgba(45, 108, 223, 0.3);
+  transition: color 0.2s, border-color 0.2s;
+}
+.post-body a:hover { color: #1a4fae; border-bottom-color: #1a4fae; }
+.post-body code {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.9em;
+  color: #c7254e;
+}
+.post-body table {
+  border-collapse: collapse;
+  margin: 1.2em auto;
+  font-size: 0.95em;
+}
+.post-body table th, .post-body table td {
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+}
+.post-body table th { background: #f5f7fa; font-weight: 600; }
+.post-body table tr:nth-child(even) { background: #fafbfc; }
+.post-body ul, .post-body ol { padding-left: 1.6em; margin: 0.8em 0; }
+.post-body ul li, .post-body ol li { margin: 0.35em 0; }
+.post-body hr {
+  border: none;
+  border-top: 1px dashed #ccc;
+  margin: 2em auto;
+  width: 60%;
+}
+
+/* 暗色模式（跟随系统，不依赖 NexT darkmode class） */
+@media (prefers-color-scheme: dark) {
+  body { background: #1b1f24; color: #c8cdd3; }
+  .post-body { color: #c8cdd3; }
+  .post-body h1, .post-body h2, .post-body h3, .post-body h4, .post-body h5, .post-body h6 { color: #e8eaed; }
+  .post-body blockquote { background: rgba(74, 144, 217, 0.1); color: #9aa5b1; }
+  .post-body code { background: rgba(255, 255, 255, 0.1); color: #e88388; }
+  .post-body table th, .post-body table td { border-color: #3a3f45; }
+  .post-body table th { background: #2d3238; }
+  .post-body table tr:nth-child(even) { background: #262a2f; }
+  .post-meta { color: #777; }
+}
+
+::selection { background: rgba(74, 144, 217, 0.25); }
+
+/* 字体调节按钮 */
+.font-size-control {
+  position: fixed;
+  right: 18px;
+  bottom: 90px;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  user-select: none;
+}
+.font-size-control button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 3px 8px;
+  opacity: 0.85;
+}
+.font-size-control button:hover { opacity: 1; }
+</style>
+
+  <noscript>
+    <link rel="stylesheet" href="/blog-preview/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/blog-preview/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <h1 class="site-title">大染志</h1>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">Junv's blog</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/blog-preview/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/blog-preview/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/blog-preview/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/blog-preview/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-about"><a href="/blog-preview/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Junv"
+      src="/blog-preview/images/avatar.gif">
+  <p class="site-author-name" itemprop="name">Junv</p>
+  <div class="site-description" itemprop="description">分享编程、运维、生活与思考</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/blog-preview/archives/">
+          <span class="site-state-item-count">311</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/blog-preview/tags/">
+        <span class="site-state-item-count">251</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/wahyd4" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;wahyd4" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/17/some-websites/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/17/some-websites/" class="post-title-link" itemprop="url">几个网络调查赚钱赚钱的网站</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-17 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-17T00:00:00+11:00">2010-12-17</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>前言：话说 本童鞋两三年前就开始参加一些调查网站，做一些调查来赚钱，但是以前是时间不够，现在是不想再写调查了，感觉那个东西有点浪费时间，也许我是因为我自己做什么事都是三分钟热情吧，不过今天还是在这里面推荐2个我自己都参加过的调查网站，其中我在一个网站还有40￥没有拿到呢，现在我也不想再去管他了。</p>
+<p>第一个是：点众（Valued Opinions）</p>
+<p><a href="/images/2010/12/12-17-3.jpg"><img src="/images/2010/12/12-17-3.jpg" title="12-17-3"></a></p>
+<p>这个网站我是真的认真做过一些调查的，而且每个调查的奖励也还很不错吧 ，我就是在这个网站还有几十块钱，而且这个点众的母公司是英国的一家调查公司，所以他的调查特别多，有时候还会发给你他转接的其他调查机构提供的调查问卷，不过都是有钱的，你就放心吧，截自官网：当您的账户达到等值人民币50元时，您将可以兑取我们为您提供的等值的<strong>卓越-亚马逊礼品卡</strong>。从2009年元旦起，当你帐户最少累积到人民币200元或金额是50的倍数时,您就可以直接兑换<strong>现金</strong>，我很推荐大家去注册这个网站。</p>
+<p><a href="/images/2010/12/12-17-2.jpg"><img src="/images/2010/12/12-17-2.jpg" title="12-17-2"></a><a href="/images/2010/12/12-17-11.jpg"><img src="/images/2010/12/12-17-11.jpg" title="12-17-1"></a></p>
+<p>注册点众：<a target="_blank" rel="noopener" href="http://www.valuedopinions.cn/index.php?id=43">点我</a></p>
+<p>第二个：GlobalTestMarket</p>
+<p><a href="/images/2010/12/12-17-4.jpg"><img src="/images/2010/12/12-17-4.jpg" title="12-17-4"></a></p>
+<p>这个是我较晚参加的调查网站，这个网站倒是真的名符其实的全球性调查站点，当你注册时需要选择你所在的国家，你注册的时候都需要适当填一些关于你自己相关信息的调查，以便网站能够为你投递相关的调查，这个网站的调查应该是很严谨的，它会严格筛选资格，因此可能你得到的调查不是很多，你得到的奖励也是以积分来计算的。你的账户必须要有1000积分才能够转换，最低积分是1000积分，我不太清楚这个换成人民币是多少，但是应该不得太少吧，因为你没进行一个调查时30-80积分左右。</p>
+<p><a href="/images/2010/12/12-17-5.jpg"><img src="/images/2010/12/12-17-5.jpg" title="12-17-5"></a></p>
+<p><a href="/images/2010/12/12-17-6.jpg"><img src="/images/2010/12/12-17-6.jpg" title="12-17-6"></a></p>
+<p>注册地址：<a target="_blank" rel="noopener" href="http://www.globaltestmarket.com/index.php">点我</a></p>
+<p>今天就为大家推荐这个两个网站吧，认真写这个东西真的很花时间，希望大家能够支持我啊。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/14/some-actions-about-keniu/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/14/some-actions-about-keniu/" class="post-title-link" itemprop="url">你可能不知道的可牛影像的几个小功能</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-14 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-14T00:00:00+11:00">2010-12-14</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>废话：这篇文章绝对不是枪文！</p>
+<p><a href="/images/2010/12/12-14-3.jpg"><img src="/images/2010/12/12-14-3.jpg" title="12-14-3"></a></p>
+<p>老实说，我平时处理图像用的最多的不是Photoshop，也不是picasa，而是可牛影像，因为绝大多数的日常图片处理都可以用它完成，而且还几乎是傻瓜式的操作，所以当然photoshop就被抛到一边了。</p>
+<p>下面就说说可牛的影像的妙之处吧。</p>
+<p>一、随时都可以很方便地处理图片</p>
+<p>在你安装了可牛影像之后，当你选中图片，然后右键是，你会发现你的右键选项里面多了一项——**使用可牛影像进行编辑和美化,**老实说我很喜欢这个功能，它可以让你很方便的直接处理你想要处理的图片，而不用再先把图像处理处理软件，而且还不用绑定软件。（注：我试过，美图秀秀，picasa都没有这个功能，虽然我一直抖喜欢用google的东东。）</p>
+<p>二、傻瓜式地创建并制作圆角图片</p>
+<p>以前你使用photoshop的话，需要自己选择几步才可以制作出圆角图片，然而可牛影像可以让我们傻瓜式的创建圆角图片，在可牛影像的菜单中，点击<strong>裁剪</strong>选项，然后勾上圆角裁剪选项，并在后门下拉菜单中选择你需要的圆角有10，20,30,50像素可供选择。如下图所示。<a href="/images/2010/12/12-14-1_conew1.jpg"><img src="/images/2010/12/12-14-1_conew1.jpg" title="12-14-1_conew1"></a>注意：如果你想要显示的效果更好，更明显，请在最后选择保存圆角图片的时候，采用png,或者gif格式，因为他们可以实现透明，而jpg格式不能实现透明，但是如果你要在白色 背景显示圆角图片，那么这三种格式够可以选择。</p>
+<p>三、图像格式互换和图像文件大小压缩</p>
+<p>很多时候，为了让网页显示图像更快，通常我会选择压缩图片文件的大小，这时候就可以使用可牛影像的这个功能，<strong>点击保存时即可出现下图所示框，</strong>可以让你改变文件的质量比，质量越低当然文件越小，对应图像也会越不清晰，所以一般我会选择控制在60%左右就好了，几乎都可以兼得了，而且一般如果原来是png或者gif比较大的图片，我会选择转换成jpg一控制文件大小。</p>
+<p><a href="/images/2010/12/12-14-2_conew1.jpg"><img src="/images/2010/12/12-14-2_conew1.jpg" title="12-14-2_conew1"></a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/13/one-week-to-learn-flex4/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/13/one-week-to-learn-flex4/" class="post-title-link" itemprop="url">一周学Flex4视频中文版</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-13 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-13T00:00:00+11:00">2010-12-13</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p><strong>废话：</strong>前几天在论坛里面看到有人讨论程序和网站的图形界面开发，有人很推荐Adobe Flex即是富互联网交互技术，于是我便在网上找了点东西看，顺便学习了下，发现原来用这个做界面真的很简单，你可以在数据处理的时候使用java,asp.net,php等技术都行，只要前台使用flex的mxml标记语言就可以了，而且我还发现原来所有的AIR桌面应该程序也是用这个做的，所以不得不说这个东西真的是太好了。</p>
+<p>……………………………………..分割线………………………………………………………..</p>
+<p><a href="/images/2010/12/12-13-2_conew1.jpg"><img src="/images/2010/12/12-13-2_conew1.jpg" title="12-13-2_conew1"></a></p>
+<p>有了上面的那些东西，所以才有了这个视频教程，这个教程是Adobe 开发者中心官方推出的一周学习flex教程，从最基础的学起，应该说只要你是有些许编程经验的对这个教程都可以看懂，稍微有一点不好的是这个视频是英文讲解，当然还有万幸的是，里面涉及的词汇都不难，而且还有更好的是<a target="_blank" rel="noopener" href="http://www.riameeting.com/">riameeting.com</a>（在这里感谢他们了。）为我们翻译的中文字幕供大家学习，这样学这个就没有任何困难了。</p>
+<p>你需要做的是下载所有的文件，使用电驴，迅雷都可以。安装压缩包里面的RIAPlayer.air首先你需要下载air的安装环境，前面我将wing微博的时候已经提到过，不知道的也可以google一下，安装好这个之后，点击运行注册就好了，这个是必须要注册的，内容可以随便写，然后就可以开始你的视频学习之旅了。</p>
+<p><a href="/images/2010/12/12-13-1_conew1.jpg"><img src="/images/2010/12/12-13-1_conew1.jpg" title="12-13-1_conew1"></a>如图所示为改视频播放器的界面。</p>
+<p>全套视频下载地址：<a href="ed2k://|file|Flex_in_a_Week[adobe%E5%AE%98%E6%96%B9%E4%B8%AD%E6%96%87%E8%A7%86%E9%A2%91%E6%95%99%E6%9D%90].rar|1343172615|E369572B5C4B853B80C553A820790818|h=MVMSG3RIM7KSFADBWQ4Y4WKJ2SG6R5PU|/">点我下载</a></p>
+<p>练习文件下载：</p>
+<p>第一天：<a target="_blank" rel="noopener" href="http://download.macromedia.com/pub/developer/flex/videotraining/assets/FiaW_Day1_ProjectArchive.zip">FLEX基础</a></p>
+<p>第二天：<a target="_blank" rel="noopener" href="http://download.macromedia.com/pub/developer/flex/videotraining/assets/FiaW_Day2_ProjectArchive.zip">事件和数据基础</a></p>
+<p>第三天：<a target="_blank" rel="noopener" href="http://download.macromedia.com/pub/developer/flex/videotraining/assets/FiaW_Day3_ProjectArchive.zip">数据捕获和管理基础</a></p>
+<p>第四天：<a target="_blank" rel="noopener" href="http://download.macromedia.com/pub/developer/flex/videotraining/assets/FiaW_Day4_ProjectArchive.zip">页面布局和动画</a></p>
+<p>第五天：<a target="_blank" rel="noopener" href="http://download.macromedia.com/pub/developer/flex/videotraining/assets/FiaW_Day5_ProjectArchive.zip">添加视觉上的吸引力</a></p>
+<p><strong>注：其他不会的可以看下载视频文件包里面的的readerme.txt，观看视频请一定使用下载包里面的RIAplayer不要使用自己的什么QQ影音播放器，否则你的字幕是不能打开的。或者给我留言，我会尽快帮你解决的！</strong></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/11/linux-2010/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/11/linux-2010/" class="post-title-link" itemprop="url">linux宝典2010</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-11 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-11T00:00:00+11:00">2010-12-11</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>阅读的时候你可能还喜欢我今天发表的：<a target="_blank" rel="noopener" href="http://www.junv.info/2010/12/11/%E7%BC%96%E7%A8%8B%E7%8F%A0%E7%8E%91%E7%AC%AC%E4%BA%8C%E7%89%88/">编程珠玑第二版</a></p>
+<p>你应该还喜欢:<a target="_blank" rel="noopener" href="http://www.junv.info/2010/11/29/linux-%E8%A7%86%E9%A2%91%E6%95%99%E7%A8%8B/">linux视频教程免费下载</a></p>
+<p>废话，这本书同样是我在图书馆找到的好书，其实我在图书馆找到的是第五版，是图书馆最新到的书，我大概翻看了一下，这本书真的很不错，首先讲得很详细，从linux的起源就讲起，而且适合各种层次的负责阅读，里面的内容既有图像界面的应用，也有适合程序员学习的shell代码操作的讲解，最后还讲linux下的编程环境以及如何编程。而且分的很细，每章都很恨详细的实例，所以值得大家阅读和学习啦。</p>
+<p><a href="/images/2010/12/thumb.jpg"><img src="/images/2010/12/thumb-236x300.jpg" title="thumb"></a></p>
+<p>内容介绍（引用）：</p>
+<p>本书详尽地介绍了Linux的方方面面。全书共分为6个部分，从讲述基本的Linux概念、shell基本命令以及图形用户界面开始，一直到最后介绍Linux编程环境，每一部分都提供了主要命令的详细解释和流程说明。本书的一个显著特点是安排了很多章节来介绍各种最新流行的Linux发行版(多达12个)。此外，本书最后提供的大量参考资料可帮助读者获得所需的各种知识。<br>本书可作为Linux新手的入门指南，对于Linux专业人员也极具参考价值。</p>
+<p>可是有点遗憾的是，我没有找到我在图书馆看到的linux宝典第五版，我只找到最新出版的英文版2010版供大家下载！</p>
+<p>下载地址：<a target="_blank" rel="noopener" href="http://u.115.com/file/f16c38a9f1">点我下载</a></p>
+<p>请有能力的同学支持正版，购买正版链接，linux宝典第五版：<a target="_blank" rel="noopener" href="http://product.dangdang.com/product.aspx?product_id=20836559">点我</a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/11/program-good/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/11/program-good/" class="post-title-link" itemprop="url">编程珠玑第二版</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-11 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-11T00:00:00+11:00">2010-12-11</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>废话：其实这几天我都想个问题，为什么我的网站的浏览量总是维持在每天20-30个人左右，没有变化，而且感觉没有太多固定的读者，很多是从google来的，找到想要的东西就走了，没有进行深入阅读，而且我的网站内容我发现也没有太多深度，于是我希望在达到100篇文章之后，提升文章的深度,和质量，减缓发表文章的频率，因为我不想做单纯的资源型博客，哪有什么意思呢？此外我也是在赌气吧，没有人点我的ad,于是我心里面暗暗想，我要等到有人点了我的广告我再发表文章，看了今天算是吧，而且还有两个很好的童鞋支持我了。谢谢你们哦！</p>
+<p>…………………………………………………我是华丽的分割线…………………………</p>
+<p><a href="/images/2010/12/12-11-1_conew1.jpg"><img src="/images/2010/12/12-11-1_conew1.jpg" title="12-11-1_conew1"></a></p>
+<p>今天给大家介绍的是编程珠玑第二版，包括中文和英文版本已经源代码下载，其实缘由是我在图书馆的新书里面看到了这部经典的图书，但是苦于图书馆的是英文版的，我不喜欢看英文，但是以前听到有人说过这本书很经典，而且我通过豆瓣得知：<br>本书是计算机科学方面的经典名著。书的内容围绕程序设计人员面对的一系列实际问题展开。作者Jon Bentley 以其独有的洞察力和创造力，引导读者理解这些问题并学会解决方法，而这些正是程序员实际编程生涯中至关重要的。本书的特色是通过一些精心设计的有趣而又颇具指导意义的程序，对实用程序设计技巧及基本设计原则进行了透彻而睿智的描述，为复杂的编程问题提供了清晰而完备的解决思路。本书对各个层次的程序员都具有很高的阅读价值。</p>
+<p>于是我今天特意为各位需要的同学分享这部书，这本书适合各个阶层的编程人员，和各类编程语言的同学们哦！大家还可以中英文对照一起看。</p>
+<p>下载地址：<a target="_blank" rel="noopener" href="http://u.115.com/file/f167b3215">点我下载</a></p>
+<p>有能力的同学，请支持正版，购买正版链接：<a target="_blank" rel="noopener" href="http://product.dangdang.com/product.aspx?product_id=20359349">点我</a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/08/android-2-3/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/08/android-2-3/" class="post-title-link" itemprop="url">Android 2.3一瞥</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-08 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-08T00:00:00+11:00">2010-12-08</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>在网上看得再多，如果自己不能真正体会，也没多少意思。所以我从昨天android 2.3 一出来我就开始下载2.3的镜像，可是不知道怎么回事，我打开SDK更新的时候，一直出现这个问题：</p>
+<p><a href="/images/2010/12/12-8-3_conew1.gif"><img src="/images/2010/12/12-8-3_conew1.gif" title="12-8-3_conew1"></a>SDK更新不了，可是如果SDK不能更新到8的话，我就不能下载android 2.3 的ADT，也就不能在电脑上模拟android 2.3了，这个问题一直困扰着我，知道今天，我在群里面看到有人这样解决，重新到官方网站下载最新的SDK ，版本号是8，然后再下载ADT就好了，这个办法果然有效，我这样做了，终于在我电脑上模拟出了android 2.3。从我第一眼看到android 2.3 我觉得的确比以前漂亮多了，难道真的是以为内那个新加入的很牛的人？总之很好看了。</p>
+<p>下面上图吧：</p>
+<p><a href="/images/2010/12/12-8-1.jpg"><img src="/images/2010/12/12-8-1.jpg" title="12-8-1"></a>首页，主要是上面的电池，信号栏变漂亮很多了，我个人不是很喜欢以前的灰色。我喜欢现在这个。</p>
+<p><a href="/images/2010/12/12-8-2.jpg"><img src="/images/2010/12/12-8-2.jpg" title="12-8-2"></a>更多，更有意思的东东，我正在慢慢试，慢慢体验，大家也来体验一下吧。</p>
+<p>你只要在你电脑里面安装<a href="developer.android.com/sdk/">android SDK</a>，(下载这个需要翻墙哦)然后下载ADT就好了，android 2.3的ADT编号是9哦。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/07/android-2-3-come/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/07/android-2-3-come/" class="post-title-link" itemprop="url">Android 2.3 姜饼出炉啦</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-07 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-07T00:00:00+11:00">2010-12-07</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>转自Cnbeta:</p>
+<p><strong>看过一系列的Gingerbread姜饼和相关传言后，今日有答案了。 Google正式在网站公布第二部旗下品牌的手机Nexus S，并同时发布Android 2.3 Gingerbread，相关开发工具已经公开下载。</strong>据介绍，Nexus S采用1GHz处理器，拥有512MB的RAM和16GB的内置闪存， 拥有4英寸的WVGA分辨率屏幕和500万像素摄像头，由运营商T-Mobile定制在美销售。该机是目前市场上软硬件配置最高的Android手机。</p>
+<p>真是千呼万唤啊，终于等到了传说中的android 2.3。不过我今天中午尝试下载android 2.3 的SDK，可是没有下载到。不知道是什么原因。再继续看看吧。</p>
+<p>下面是android 网站和 nexus s 的官方网站图片，大家可以看看。</p>
+<p>不过android的网站已经被墙了，大家需要翻墙才可以看哦。</p>
+<p><a href="/images/2010/12/12-7-1_conew1.jpg"><img src="/images/2010/12/12-7-1_conew1.jpg" title="12-7-1_conew1"></a><a href="/images/2010/12/12-7-2_conew1.jpg"><img src="/images/2010/12/12-7-2_conew1.jpg" title="12-7-2_conew1"></a></p>
+<p><a target="_blank" rel="noopener" href="http://www.android.com/">android</a>  <a target="_blank" rel="noopener" href="http://www.google.com/nexus/#!/index">Nexus s</a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/06/3d-flash/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/06/3d-flash/" class="post-title-link" itemprop="url">3D flash抽签程序</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-06 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-06T00:00:00+11:00">2010-12-06</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>昨天在中国交互设计大赛上看到这个作品3D抽签程序，我试用了感觉很酷，所以就分享给大家，并提供下载吧。</p>
+<p>下面就详细说说这个软件：</p>
+<p><a href="/images/2010/12/s.jpg"><img src="/images/2010/12/s-300x223.jpg" title="s"></a></p>
+<p>如图所示是软件运行的样子，点击运行3Drandom.swf 即可。你可以用flash player来使用这个软件，也可以用类似于QQ影音这样的播放器来使用，或者使用浏览器打开这个程序都是可以的。</p>
+<p>这个程序实现的是一个抽签效果，所有参与抽签的姓名会在球面滚动，当你按下<strong>空格键</strong>是则会选出被抽中的人，然后<strong>再按下空格键取消</strong>，如此往复则可以多次运行程序，</p>
+<p>更有意思的是，作者制作的这个程序还实现了3D版本，在程序运行时你可以点击<strong>鼠标左键</strong>，即可进入3D模式，不过此模式下你需要佩戴红绿(或红蓝)3D眼镜使用，才可以看到效果。如下图所示：</p>
+<p>最重要的一点：如何添加被抽签人名单？</p>
+<p>其实这个已经有作者制作得很简单了，<strong>只要你将想要添加的人的名字添加到一个文本文档里面就可以了(既可以是中文，也可是英文哦)。并命名为 name.txt</strong>就好了。</p>
+<p>本质来说这个效果有点类似于wordpress 3D标签插件效果，不过这个软件的防锯齿功能做的不是很好，希望以后可以看到更好的版本出现。</p>
+<p>这个程序由一大一学生设计是不是很牛呢。</p>
+<p>免费下载地址：<a target="_blank" rel="noopener" href="http://u.115.com/file/f154b19d8e">点我下载</a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/06/vired/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/06/vired/" class="post-title-link" itemprop="url">邪乎，耶乎！</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-06 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-06T00:00:00+11:00">2010-12-06</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>话说我前面还写了一篇《<a target="_blank" rel="noopener" href="http://www.junv.info/2010/11/20/%E8%B0%88%E8%B0%88%E5%BD%A9%E7%A5%A8/">谈谈彩票</a>》，里面满是没有中奖的辛酸和无奈。</p>
+<p>可是就在这之后，出乎意料的是在这后面连续四期我连续中奖，而且这四次都是蓝号，我感觉好神奇。</p>
+<p>我自己认为貌似自己看出了蓝号的一些规律，但是也许只是偶然吧。</p>
+<p>老实说我不是一个很本分的人，我也有点贪心，在连续中了5块之后，我有点不安于现状了，今天早上起来我买了8块钱的双色球，期望于中不止五块的奖，但是我感觉这次中蓝号的概率不是很大，于是我买了两个蓝号 1,16号，16号买了三注。而且我机选了4注彩票的蓝号。</p>
+<p>如果中不到奖也好，这下可以打消我连续买彩票的念头了，但是我仍然会说到做到每周买一次彩票。算是给自己留下一个希望，也算是支持中国福利事业吧。</p>
+<p>微博祈祷吧，哈哈！</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://demo.junv.cc/2010/12/05/wing/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/blog-preview/images/avatar.gif">
+      <meta itemprop="name" content="Junv">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="大染志">
+      <meta itemprop="description" content="分享编程、运维、生活与思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 大染志">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/blog-preview/2010/12/05/wing/" class="post-title-link" itemprop="url">新浪微博客户端wing</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2010-12-05 00:00:00" itemprop="dateCreated datePublished" datetime="2010-12-05T00:00:00+11:00">2010-12-05</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-04 09:42:08" itemprop="dateModified" datetime="2026-08-04T09:42:08+10:00">2026-08-04</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>老实说虽然我很早就注册了新浪微博课QQ微博，但是我却没有很好的打理它，当然也没有经常关注微博的变化和发展，今天再次登录我的微微博时，发现新浪微博已经变了很多，很多了。比起QQ微博当然要强大很多倍了，从每个方面。</p>
+<p>于是今天给大家推荐的是一款新浪微博电脑桌面客户端wing,相信很多常用新浪的朋友已经很熟悉了吧，但是还是在这里向大家推荐吧，为了更多不清楚的朋友。</p>
+<p>此软件是基于Adobe air 开发，意味着你可以在任何支持adobe air的客户端运行软件，当然在windows ，mac,linux下都可以运行软件了，但是你需要做的就是首先确保你的电脑安装有<a target="_blank" rel="noopener" href="http://airdownload.adobe.com/air/win/download/latest/AdobeAIRInstaller.exe">Abobe air</a>客户端，然后下载<a target="_blank" rel="noopener" href="http://wing.uedsite.com/">wing</a>(官方)</p>
+<p>这个软件的界面也是相当的漂亮，整个界面的布局参考了类似QQ的布局，同样加入了换肤等功能，使得界面非常漂亮。</p>
+<p><a href="/images/2010/12/12-5-1_conew1.jpg"><img src="/images/2010/12/12-5-1_conew1.jpg" title="12-5-1_conew1"></a>这界面的菜单还是很丰富的，包括主页，微博主页，和关于我的微博，评论，私信和收藏几个类别。而且通过设置你可以实现更多的功能，比如对界面进行调整，对新微博的提示功能，你还可以查看历史记录，甚至备份你的微博信息。是不是很强大呢？</p>
+<p>其实更让人惊讶的是这个程序是一个大二女生开发的，每每想到此，心中的敬意油然而生！此女生的<a target="_blank" rel="noopener" href="http://www.uedsite.com/">博客</a>大家可以进去看看。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+  <nav class="pagination">
+    <a class="extend prev" rel="prev" title="上一页" aria-label="上一页" href="/blog-preview/page/14/"><i class="fa fa-angle-left"></i></a><a class="page-number" href="/blog-preview/">1</a><span class="space">&hellip;</span><a class="page-number" href="/blog-preview/page/14/">14</a><span class="page-number current">15</span><a class="page-number" href="/blog-preview/page/16/">16</a><span class="space">&hellip;</span><a class="page-number" href="/blog-preview/page/32/">32</a><a class="extend next" rel="next" title="下一页" aria-label="下一页" href="/blog-preview/page/16/"><i class="fa fa-angle-right"></i></a>
+  </nav>
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 2012 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Junv</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+  <a role="button" class="book-mark-link book-mark-link-fixed"></a>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script>
+/* 字号调节 A- / A / A+（阅读体验） */
+(function () {
+  'use strict';
+  function initFontSize() {
+    var postBody = document.querySelector('.post-body');
+    if (!postBody || document.getElementById('font-size-control')) return;
+    var bar = document.createElement('div');
+    bar.id = 'font-size-control';
+    bar.className = 'font-size-control';
+    var labels = [['A-', -1], ['A', 0], ['A+', 1]];
+    var current = 1.0;
+    labels.forEach(function (item) {
+      var btn = document.createElement('button');
+      btn.textContent = item[0];
+      btn.title = item[0] === 'A-' ? '减小字号' : item[0] === 'A+' ? '增大字号' : '恢复默认';
+      btn.addEventListener('click', function () {
+        if (item[1] === 0) current = 1.0;
+        else current = Math.min(1.4, Math.max(0.8, current + item[1] * 0.1));
+        postBody.style.fontSize = current + 'em';
+      });
+      bar.appendChild(btn);
+    });
+    document.body.appendChild(bar);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFontSize);
+  } else {
+    initFontSize();
+  }
+})();
+</script>
+
+</body>
+</html>
