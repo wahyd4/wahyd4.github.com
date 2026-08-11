@@ -1,0 +1,18 @@
+<div class="tag-cloud">
+  <div class="tag-cloud-stats">共 {{ site.tags.length }} 个标签</div>
+  <div class="tag-cloud-tags" id="tag-cloud">
+    {{ tagcloud({
+      min_font: 14,
+      max_font: 52,
+      unit: 'px',
+      amount: 0,
+      orderby: 'name',
+      order: 1,
+      show_count: true,
+      count_class: 'tag-count',
+      class: 'tag-cloud',
+      separator: ''
+      })
+    }}
+  </div>
+</div>
