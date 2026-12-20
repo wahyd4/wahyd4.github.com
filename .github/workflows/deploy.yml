@@ -13,6 +13,8 @@ on:
       - '_config*.yml'
       - 'package.json'
       - 'package-lock.json'
+      - 'README.md'
+      - '.github/**'
   workflow_dispatch:
 
 permissions:
