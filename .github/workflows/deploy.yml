@@ -56,6 +56,8 @@ jobs:
           find . -path ./.git -prune -o -type d -empty -print0 | xargs -0 rmdir
           # copy fresh build
           cp -r "${GITHUB_WORKSPACE}/public/." .
+          # keep the No Anthropic / No Claude README on master as well
+          cp "${GITHUB_WORKSPACE}/README.md" .
           git add -A
           if git diff --cached --quiet; then
             echo "No changes to deploy."
