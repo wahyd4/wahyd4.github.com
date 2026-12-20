@@ -4,4 +4,23 @@ layout: nil
 User-agent: *
 Disallow: 
 
+# Block Anthropic / Claude AI agents, crawlers and bots (see README)
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-Agent
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
 Sitemap: {{ site.url }}/sitemap.xml 
